@@ -1,0 +1,1228 @@
+{
+  "nombre": "Cocinero SALUD Aragón 2023",
+  "anio": 2023,
+  "fecha_prueba": "2023-11-26",
+  "penalizacion_error": 0.3333,
+  "preguntas": [
+    {
+      "numero": 1,
+      "enunciado": "De acuerdo con el Art. 9.3 de la Constitución Española NO se garantiza, entre otros:",
+      "opciones": {
+        "A": "El principio de jerarquía normativa.",
+        "B": "La interdicción de la discrecionalidad de los poderes públicos.",
+        "C": "El principio de seguridad jurídica.",
+        "D": "El principio de irretroactividad de las disposiciones."
+      },
+      "correcta": "D"
+    },
+    {
+      "numero": 2,
+      "enunciado": "Según el artículo 36 del Estatuto de Autonomía de Aragón, el número de Diputados y Diputadas de las Cortes de Aragón nunca podría ser:",
+      "opciones": {
+        "A": "70 diputados y diputadas.",
+        "B": "78 diputados y diputadas.",
+        "C": "62 diputados y diputadas.",
+        "D": "68 diputados y diputadas."
+      },
+      "correcta": "C"
+    },
+    {
+      "numero": 3,
+      "enunciado": "Según el artículo 71.17 del Estatuto de Autonomía de Aragón, es competencia exclusiva de la Comunidad Autónoma de Aragón:",
+      "opciones": {
+        "A": "La seguridad alimentaria.",
+        "B": "Legislación básica y régimen económico de la Seguridad Social.",
+        "C": "Bases y coordinación general de la sanidad.",
+        "D": "Legislación sobre productos farmacéuticos."
+      },
+      "correcta": "A"
+    },
+    {
+      "numero": 4,
+      "enunciado": "Según el artículo 77.1 del Estatuto de Autonomía de Aragón, \"la gestión de la asistencia sanitaria de la Seguridad Social\" es una competencia ...... de la Comunidad Autónoma de Aragón:",
+      "opciones": {
+        "A": "Ejecutiva.",
+        "B": "Comparativa.",
+        "C": "Exclusiva.",
+        "D": "Descriptiva."
+      },
+      "correcta": "A"
+    },
+    {
+      "numero": 5,
+      "enunciado": "Según el artículo 71.56 del Estatuto de Autonomía de Aragón, \"la ordenación farmacéutica\" es una competencia ......... de la Comunidad Autónoma de Aragón:",
+      "opciones": {
+        "A": "Ejecutiva.",
+        "B": "Comparativa.",
+        "C": "Exclusiva.",
+        "D": "Descriptiva."
+      },
+      "correcta": "C"
+    },
+    {
+      "numero": 6,
+      "enunciado": "Según el artículo 14 del Estatuto de Autonomía de Aragón, \"tienen derecho a acceder a los servicios públicos de salud, en condiciones de igualdad, universalidad y calidad\":",
+      "opciones": {
+        "A": "Sólo los aragoneses de origen.",
+        "B": "Los aragoneses de origen y resto de españoles, únicamente.",
+        "C": "Todas las personas.",
+        "D": "Ninguno de los anteriores."
+      },
+      "correcta": "C"
+    },
+    {
+      "numero": 7,
+      "enunciado": "Indique entre las abajo referidas, cuál es la población de Aragón más poblada según la edición de abril de 2022 del Instituto Aragonés de Estadística:",
+      "opciones": {
+        "A": "Fraga.",
+        "B": "Tarazona.",
+        "C": "Utebo.",
+        "D": "Caspe."
+      },
+      "correcta": "C"
+    },
+    {
+      "numero": 8,
+      "enunciado": "Cuál es el pico más alto del Sistema Ibérico en Aragón:",
+      "opciones": {
+        "A": "Aneto.",
+        "B": "Monte Perdido.",
+        "C": "Collarada.",
+        "D": "Moncayo."
+      },
+      "correcta": "D"
+    },
+    {
+      "numero": 9,
+      "enunciado": "En el ámbito territorial de la Comunidad Autónoma de Aragón, los titulares de los establecimientos y espacios abiertos al público y los organizadores de espectáculos y actividades recreativas están obligados a impedir el acceso o a expulsar de los mismos a las siguientes personas, con el auxilio, si es necesario, de la fuerza pública, a las personas que lleven y exhiban públicamente símbolos, indumentaria u objetos que inciten:",
+      "opciones": {
+        "A": "A la violencia, a la discriminación o la lesbifobia.",
+        "B": "A la homofobia, la transfobia o la interfobia.",
+        "C": "A la bifobia, la interfobia o la transfamilifobia.",
+        "D": "A cualquiera de las referencias anteriores."
+      },
+      "correcta": "B"
+    },
+    {
+      "numero": 10,
+      "enunciado": "La Ley 7/2018, de 28 de junio, de igualdad de oportunidades entre mujeres y hombres en Aragón, NO es de aplicación:",
+      "opciones": {
+        "A": "A la Administración de la Comunidad Autónoma de Aragón y sus organismos autónomos, y a todas las entidades que conforman el sector público del Gobierno de Aragón.",
+        "B": "A las entidades que integran la Administración local, sus organismos autónomos, consorcios, fundaciones y demás entidades con personalidad jurídica propia en los que sea mayoritaria la representación directa de dichas entidades.",
+        "C": "A las entidades privadas que suscriban contratos o convenios de colaboración con las Administraciones públicas de Aragón o sean beneficiarias de ayudas o subvenciones concedidas por ellas.",
+        "D": "A las personas físicas y jurídicas, salvo que se vean compelidas a su cumplimiento por otras normas de carácter estatal o Comunitario."
+      },
+      "correcta": "D"
+    },
+    {
+      "numero": 11,
+      "enunciado": "Según la Ley 7/2018 de 28 de junio, quién preside la Comisión Interdepartamental para la Igualdad:",
+      "opciones": {
+        "A": "El titular de la Consejería de Ciudadanía y Derechos Sociales.",
+        "B": "El Presidente del Gobierno de Aragón.",
+        "C": "La persona titular del Instituto Aragonés de la Mujer.",
+        "D": "El Justicia de Aragón."
+      },
+      "correcta": "C"
+    },
+    {
+      "numero": 12,
+      "enunciado": "Sin perjuicio de la tutela jurisdiccional correspondientes a los órganos judiciales, ¿qué institución es garante del derecho a la igualdad entre hombres y mujeres en las actuaciones de las Administraciones Públicas?",
+      "opciones": {
+        "A": "Justicia de Aragón.",
+        "B": "La Comisión de Igualdad.",
+        "C": "El Consejo Aragonés por la igualdad de género.",
+        "D": "El Departamento de Ciudadanía y Derechos Sociales."
+      },
+      "correcta": "A"
+    },
+    {
+      "numero": 13,
+      "enunciado": "Según el art.14 Ley General de Sanidad, la facultad de elección de médico en Atención Primaria, se podrá elegir en el conjunto de la ciudad en los núcleos de población de más de:",
+      "opciones": {
+        "A": "250.000 habitantes.",
+        "B": "150.000 habitantes.",
+        "C": "50.000 habitantes.",
+        "D": "500.000 habitantes."
+      },
+      "correcta": "A"
+    },
+    {
+      "numero": 14,
+      "enunciado": "Según el artículo 9 de la Ley de Salud de Aragón, \"el titular del derecho a la información clínica\" es:",
+      "opciones": {
+        "A": "Los aragoneses de origen.",
+        "B": "Equipo médico que lo atiende.",
+        "C": "El paciente.",
+        "D": "Ninguno de los anteriores."
+      },
+      "correcta": "C"
+    },
+    {
+      "numero": 15,
+      "enunciado": "Según el artículo 4.2. de la Ley 31/95, de Prevención de Riesgos Laborales, cómo se denomina la posibilidad de que un trabajador sufra un determinado daño derivado del trabajo:",
+      "opciones": {
+        "A": "Riesgo laboral.",
+        "B": "Prevención.",
+        "C": "Daños derivados del trabajo.",
+        "D": "Ninguno de los anteriores."
+      },
+      "correcta": "A"
+    },
+    {
+      "numero": 16,
+      "enunciado": "¿Cuál de los siguientes objetivos NO es responsabilidad del Servicio de dietética del hospital?",
+      "opciones": {
+        "A": "Recoger muestras para hacer análisis microbiológicos.",
+        "B": "Planificar y calibrar los menús de las diferentes dietas.",
+        "C": "Reparto en las Unidades de Enfermería de las bandejas.",
+        "D": "Elaboración de un código de dietas, conjuntamente con la Comisión de Nutrición y el Servicio de Endocrinología."
+      },
+      "correcta": "C"
+    },
+    {
+      "numero": 17,
+      "enunciado": "En una cocina central, cuando la entrada de materia prima y la salida de los platos elaborados se disponen en lugares opuestos, el avance es en un sentido, pero en algún punto se produce un ángulo para aprovechar el espacio. Se denomina:",
+      "opciones": {
+        "A": "Distribución en \"U\".",
+        "B": "Distribución en \"L\".",
+        "C": "Distribución en Ángulo.",
+        "D": "Distribución Lineal."
+      },
+      "correcta": "B"
+    },
+    {
+      "numero": 18,
+      "enunciado": "¿Qué generador de calor EVITA la pérdida de líquidos, la deshidratación y resecamiento de los alimentos especialmente si es al vacío?",
+      "opciones": {
+        "A": "Horno.",
+        "B": "Microondas.",
+        "C": "Olla a presión.",
+        "D": "Baño maría."
+      },
+      "correcta": "D"
+    },
+    {
+      "numero": 19,
+      "enunciado": "Cuando NO es conveniente utilizar hornos de convección con el aire conectado:",
+      "opciones": {
+        "A": "Para preparar alimentos deshidratados.",
+        "B": "Para preparar galletas.",
+        "C": "Para preparar soufflé.",
+        "D": "Para preparar croissant."
+      },
+      "correcta": "C"
+    },
+    {
+      "numero": 20,
+      "enunciado": "Qué aparato eléctrico se utiliza para crear todo tipo de mezclas, masas, salsa, montar, nata, cremas:",
+      "opciones": {
+        "A": "Amasadora.",
+        "B": "Batidora.",
+        "C": "Picadora.",
+        "D": "Todas son correctas."
+      },
+      "correcta": "B"
+    },
+    {
+      "numero": 21,
+      "enunciado": "Cuchilla circular giratoria, sobre cuyo filo pasa con movimiento de vaivén el género que va sujeto y es \"empujado\" por resorte o a mano. En ocasiones lleva afilador incorporado.",
+      "opciones": {
+        "A": "Ralladora.",
+        "B": "Trinchadora.",
+        "C": "Moledora-Refinadora.",
+        "D": "Peladora."
+      },
+      "correcta": "B"
+    },
+    {
+      "numero": 22,
+      "enunciado": "De los métodos para eliminar las plagas de roedores, ¿cuál NO se podrá usar en locales donde se manipulen alimentos?",
+      "opciones": {
+        "A": "Trampas con cebo.",
+        "B": "Veneno en polvo.",
+        "C": "Cebos envenenados.",
+        "D": "Alimentos envenenados."
+      },
+      "correcta": "B"
+    },
+    {
+      "numero": 23,
+      "enunciado": "Temperatura óptima de crecimiento de las bacterias responsables de toxiinfecciones alimentarias.",
+      "opciones": {
+        "A": "≤ 5 °C.",
+        "B": "37 °C.",
+        "C": "Temperatura de refrigeración.",
+        "D": "+85 °C."
+      },
+      "correcta": "B"
+    },
+    {
+      "numero": 24,
+      "enunciado": "¿Cuál de las opciones sería contaminación biológica?",
+      "opciones": {
+        "A": "Una piedra en el paquete de lentejas.",
+        "B": "Restos de antibiótico veterinario en un filete.",
+        "C": "Alimento con moho.",
+        "D": "Un plástico en un plato de comida en un restaurante."
+      },
+      "correcta": "C"
+    },
+    {
+      "numero": 25,
+      "enunciado": "Según los principios básicos de manipulación de alimentos, ¿Qué alimentos son más susceptibles de contaminación?",
+      "opciones": {
+        "A": "Alimentos liofilizados.",
+        "B": "Pastas y legumbres.",
+        "C": "Azúcar y miel.",
+        "D": "Carne picada, pescado y leche."
+      },
+      "correcta": "D"
+    },
+    {
+      "numero": 26,
+      "enunciado": "A la muestra representativa de las diferentes comidas preparadas servidas a los consumidores diariamente y que posibilita la realización de los estudios epidemiológicos que, en su caso, sean necesarios, se le denomina:",
+      "opciones": {
+        "A": "Dieta basal.",
+        "B": "Ración.",
+        "C": "Comida testigo.",
+        "D": "Plato del día."
+      },
+      "correcta": "C"
+    },
+    {
+      "numero": 27,
+      "enunciado": "Al método de cálculo y control del valor del inventario que se basa, en que lo primero en entrar, será lo primero en salir, se le denomina:",
+      "opciones": {
+        "A": "LIFO.",
+        "B": "FIFO.",
+        "C": "Método real.",
+        "D": "Método del último precio."
+      },
+      "correcta": "B"
+    },
+    {
+      "numero": 28,
+      "enunciado": "Los métodos que producen la desecación en un producto son:",
+      "opciones": {
+        "A": "Liofilización y Oreado.",
+        "B": "Salazón y envasado al vacío.",
+        "C": "Liofilización y adobo.",
+        "D": "Encurtido y deshidratación."
+      },
+      "correcta": "A"
+    },
+    {
+      "numero": 29,
+      "enunciado": "Un recipiente de cierre hermético y que por la acción del vapor se utiliza principalmente para la esterilización es:",
+      "opciones": {
+        "A": "Un bote de conserva.",
+        "B": "Una lata de conserva.",
+        "C": "Un baño de vapor.",
+        "D": "Un autoclave."
+      },
+      "correcta": "D"
+    },
+    {
+      "numero": 30,
+      "enunciado": "¿Cuál de estos efectos se pueden producir en un tratamiento de esterilización?",
+      "opciones": {
+        "A": "Oxidación de azúcares.",
+        "B": "Caramelización de las grasas.",
+        "C": "Potenciación de las proteínas.",
+        "D": "Pérdida de vitaminas hidrosolubles."
+      },
+      "correcta": "D"
+    },
+    {
+      "numero": 31,
+      "enunciado": "El objetivo principal para el almacenamiento y conservación de los alimentos a una temperatura de -18 °C:",
+      "opciones": {
+        "A": "Evitar toda actividad bacteriana.",
+        "B": "Evitar la formación de cristales de hielo.",
+        "C": "Conservarlos por tiempo indefinido.",
+        "D": "Evitar que los alimentos se resequen."
+      },
+      "correcta": "A"
+    },
+    {
+      "numero": 32,
+      "enunciado": "A quién le corresponde la elaboración de un plan para el análisis de potenciales de riesgos alimentarios en el marco de la propia actividad desarrollada:",
+      "opciones": {
+        "A": "La empresa.",
+        "B": "La autoridad sanitaria.",
+        "C": "La inspección sanitaria.",
+        "D": "Ninguna de las citadas."
+      },
+      "correcta": "A"
+    },
+    {
+      "numero": 33,
+      "enunciado": "De los siguientes tipos de cocción, ¿Cuál se aplicaría el método de cocción mixto?",
+      "opciones": {
+        "A": "Escalfado.",
+        "B": "Estofado.",
+        "C": "Gratinado.",
+        "D": "De las tres anteriores ninguna es correcta."
+      },
+      "correcta": "B"
+    },
+    {
+      "numero": 34,
+      "enunciado": "Según el reglamento CE 852/2004 de 29 de abril, ¿de cuántos principios consta un APPCC?",
+      "opciones": {
+        "A": "Los requeridos por la C.A en ese momento.",
+        "B": "3.",
+        "C": "Del número que disponga la autoridad competente en materia sanitaria de cada C.A.",
+        "D": "7."
+      },
+      "correcta": "D"
+    },
+    {
+      "numero": 35,
+      "enunciado": "Al conjunto de actividades o medidas adoptadas o previstas en todas las fases de actividad de la empresa con el fin de evitar o disminuir los riesgos derivados del trabajo, se le denomina:",
+      "opciones": {
+        "A": "Protección.",
+        "B": "APPCC.",
+        "C": "Análisis de peligros.",
+        "D": "Prevención."
+      },
+      "correcta": "D"
+    },
+    {
+      "numero": 36,
+      "enunciado": "¿Quién velará por el cumplimiento de la normativa en materia de prevención de riesgos laborales?",
+      "opciones": {
+        "A": "El trabajador.",
+        "B": "El empresario.",
+        "C": "Las administraciones públicas.",
+        "D": "A y B correctas."
+      },
+      "correcta": "C"
+    },
+    {
+      "numero": 37,
+      "enunciado": "¿Cuál de los siguientes NO es equipo de protección individual?",
+      "opciones": {
+        "A": "Guantes.",
+        "B": "Gafas.",
+        "C": "Mascarillas.",
+        "D": "Uniforme común."
+      },
+      "correcta": "D"
+    },
+    {
+      "numero": 38,
+      "enunciado": "¿Cuál de estos alimentos NO puede llevar una Dieta libre de gluten?",
+      "opciones": {
+        "A": "Huevos.",
+        "B": "Legumbres.",
+        "C": "Frutos secos naturales.",
+        "D": "Higos secos."
+      },
+      "correcta": "D"
+    },
+    {
+      "numero": 39,
+      "enunciado": "De estos alimentos, ¿Cuál NO es un alérgeno?",
+      "opciones": {
+        "A": "Huevos.",
+        "B": "Altramuces.",
+        "C": "Pescado.",
+        "D": "Tomate."
+      },
+      "correcta": "D"
+    },
+    {
+      "numero": 40,
+      "enunciado": "¿En qué etapa de la vida es más frecuente encontrar casos de malnutrición?",
+      "opciones": {
+        "A": "En la infancia.",
+        "B": "En la adolescencia.",
+        "C": "Entre las personas ancianas.",
+        "D": "En la edad adulta."
+      },
+      "correcta": "C"
+    },
+    {
+      "numero": 41,
+      "enunciado": "Qué dieta está indicada para la colelitiasis:",
+      "opciones": {
+        "A": "Dieta pobre en residuos.",
+        "B": "Dieta hipoproteica.",
+        "C": "Dieta de protección biliar.",
+        "D": "Dieta blanda con residuos."
+      },
+      "correcta": "C"
+    },
+    {
+      "numero": 42,
+      "enunciado": "¿Cuál de los siguientes mariscos es un molusco?",
+      "opciones": {
+        "A": "Gamba.",
+        "B": "Bígaro.",
+        "C": "Buey de Mar.",
+        "D": "Centollo."
+      },
+      "correcta": "B"
+    },
+    {
+      "numero": 43,
+      "enunciado": "De los siguientes productos, ¿cuál tiene el pH alcalino?",
+      "opciones": {
+        "A": "Refresco de cola.",
+        "B": "Abrillantador lavavajillas.",
+        "C": "Friegasuelos amoniacal.",
+        "D": "Ninguna de las anteriores es correcta."
+      },
+      "correcta": "C"
+    },
+    {
+      "numero": 44,
+      "enunciado": "Entre los pescados grasos se encuentran:",
+      "opciones": {
+        "A": "Caballa, lenguado y bacalao.",
+        "B": "Salmón, pescadilla y tiburón.",
+        "C": "Corvina, abadejo y lisa.",
+        "D": "Sardina, atún y trucha."
+      },
+      "correcta": "D"
+    },
+    {
+      "numero": 45,
+      "enunciado": "Cómo se denomina al corte de pescado grueso y redondo, limpio de espinas y piel, con peso aproximado de 50 a 75 gramos:",
+      "opciones": {
+        "A": "Rodaja.",
+        "B": "Suprema.",
+        "C": "Medallón.",
+        "D": "Filete."
+      },
+      "correcta": "C"
+    },
+    {
+      "numero": 46,
+      "enunciado": "Señale la respuesta INCORRECTA:",
+      "opciones": {
+        "A": "El atún tiene el cuerpo en forma de uso, cabeza corta y redonda, dos grandes aletas dorsales y puede llegar a medir hasta 4 m.",
+        "B": "El bonito se diferencia del atún por que tiende a tener una carne más sabrosa.",
+        "C": "La carne del atún es más oscura y áspera que la del bonito.",
+        "D": "Tanto el bonito del norte como el atún blanco, son los túnidos más valiosos y escasos del mercado."
+      },
+      "correcta": "A"
+    },
+    {
+      "numero": 47,
+      "enunciado": "Según el Real Decreto que regula el etiquetado de la carne de vacuno, se conoce a la Ternera Blanca o carne de Ternera Blanca, a aquélla que procede de:",
+      "opciones": {
+        "A": "Hembra mayor de 48 meses.",
+        "B": "Macho o hembra mayor de 12 meses hasta 24.",
+        "C": "Hembra desde un día después de que se cumpla 8 meses de edad hasta el día en que cumplan 12 meses de edad.",
+        "D": "Macho o hembra desde el día de su nacimiento hasta el día en que cumplan 8 meses de edad."
+      },
+      "correcta": "D"
+    },
+    {
+      "numero": 48,
+      "enunciado": "¿Cómo se denomina el porcino desde que nace hasta el destete y que se sacrifica a partir de los 15 días de su nacimiento?",
+      "opciones": {
+        "A": "Verraco.",
+        "B": "Tostón.",
+        "C": "Lechón.",
+        "D": "Cerdo."
+      },
+      "correcta": "C"
+    },
+    {
+      "numero": 49,
+      "enunciado": "De las siguientes afirmaciones, indique la INCORRECTA.",
+      "opciones": {
+        "A": "La denominación única de \"Aceite\" corresponderá siempre al de oliva.",
+        "B": "Se prohíbe la mezcla de aceites de oliva con los de semillas.",
+        "C": "Aceite de cacahuete puede ser Virgen o Refinado.",
+        "D": "Las grasas comestibles, sebos, mantecas y la margarina, al fundir serán claras y transparentes."
+      },
+      "correcta": "D"
+    },
+    {
+      "numero": 50,
+      "enunciado": "La mezcla de aceite de oliva virgen (en menor proporción) y aceite de oliva refinado (en mayor proporción), se denomina:",
+      "opciones": {
+        "A": "Aceite de oliva lampante.",
+        "B": "Aceite de oliva refinado.",
+        "C": "Aceite de orujo de oliva.",
+        "D": "Aceite de oliva."
+      },
+      "correcta": "D"
+    },
+    {
+      "numero": 51,
+      "enunciado": "De las siguientes sopas, ¿Cuál tiene como uno de sus ingredientes mahonesa?",
+      "opciones": {
+        "A": "Sopa de antruejo.",
+        "B": "Sopa playera.",
+        "C": "Sopa de maimones.",
+        "D": "Sopa sevillana."
+      },
+      "correcta": "D"
+    },
+    {
+      "numero": 52,
+      "enunciado": "¿Cuál es el ingrediente principal y que le da nombre a la crema Dubarry?",
+      "opciones": {
+        "A": "Coliflor.",
+        "B": "Lechuga.",
+        "C": "Calabaza.",
+        "D": "Patata."
+      },
+      "correcta": "A"
+    },
+    {
+      "numero": 53,
+      "enunciado": "De las siguientes cremas, ¿Cual tiene como uno de sus ingredientes lentejas?",
+      "opciones": {
+        "A": "Crema Conde.",
+        "B": "Crema Conti.",
+        "C": "Crema Bretona.",
+        "D": "Ninguna de las anteriores es correcta."
+      },
+      "correcta": "B"
+    },
+    {
+      "numero": 54,
+      "enunciado": "Qué ventajas ofrece el arroz entero, sin descascarillar:",
+      "opciones": {
+        "A": "Mayor facilidad de manipulación.",
+        "B": "Mayores propiedades nutritivas.",
+        "C": "Una digestión más rápida y sencilla.",
+        "D": "Es el más recomendable en todas las dietas terapéuticas."
+      },
+      "correcta": "B"
+    },
+    {
+      "numero": 55,
+      "enunciado": "Indique en cuál de los siguientes platos deberá ir agregándose el caldo poco a poco, conforme vaya consumiéndose:",
+      "opciones": {
+        "A": "Arroz a la cubana.",
+        "B": "Arroz caldoso.",
+        "C": "Risotto a la milanesa.",
+        "D": "Arroz a banda."
+      },
+      "correcta": "C"
+    },
+    {
+      "numero": 56,
+      "enunciado": "¿Qué es el Arroz Emperatriz?",
+      "opciones": {
+        "A": "Es una guarnición para pescados.",
+        "B": "Es un risotto de setas y trufa.",
+        "C": "Es un plato típico de Suiza.",
+        "D": "Es un postre."
+      },
+      "correcta": "D"
+    },
+    {
+      "numero": 57,
+      "enunciado": "Los derivados de los huevos se clasifican en:",
+      "opciones": {
+        "A": "Primarios, secos y productos compuestos.",
+        "B": "Primarios y productos compuestos.",
+        "C": "Primarios y secos.",
+        "D": "Primarios, congelados y huevo en polvo."
+      },
+      "correcta": "A"
+    },
+    {
+      "numero": 58,
+      "enunciado": "La clara de huevo tiene diferentes utilidades. Indique la INCORRECTA.",
+      "opciones": {
+        "A": "Elemento de esponjamiento.",
+        "B": "Clarificación.",
+        "C": "Realza sabores.",
+        "D": "Ligazón."
+      },
+      "correcta": "C"
+    },
+    {
+      "numero": 59,
+      "enunciado": "Un huevo cocinado con cáscara, en agua hirviendo salada, durante 5 minutos y luego sumergido en agua fría, obtendremos:",
+      "opciones": {
+        "A": "Huevo pasado por agua.",
+        "B": "Huevo duro.",
+        "C": "Huevo Mollet.",
+        "D": "Huevo escalfado."
+      },
+      "correcta": "C"
+    },
+    {
+      "numero": 60,
+      "enunciado": "Qué método de cocinado NO se usa para carnes tiernas:",
+      "opciones": {
+        "A": "A la broche.",
+        "B": "A la sartén.",
+        "C": "Estofadas.",
+        "D": "A la parrilla."
+      },
+      "correcta": "C"
+    },
+    {
+      "numero": 61,
+      "enunciado": "Qué método de cocción de alimentos en agua emplea una temperatura entre 80-85°C:",
+      "opciones": {
+        "A": "Pochado.",
+        "B": "Rehogado.",
+        "C": "Escalfado.",
+        "D": "Glaseado."
+      },
+      "correcta": "C"
+    },
+    {
+      "numero": 62,
+      "enunciado": "De las siguientes aves, cuáles están en el grupo de las gallináceas:",
+      "opciones": {
+        "A": "Patos.",
+        "B": "Pichones.",
+        "C": "Pintadas.",
+        "D": "Gansos."
+      },
+      "correcta": "C"
+    },
+    {
+      "numero": 63,
+      "enunciado": "En una dieta equilibrada el valor calórico total de los lípidos NO sobrepasará:",
+      "opciones": {
+        "A": "El 20-40%.",
+        "B": "El 35-40%.",
+        "C": "El 15-20%.",
+        "D": "El 30-35%."
+      },
+      "correcta": "D"
+    },
+    {
+      "numero": 64,
+      "enunciado": "A la guarnición compuesta por chalotas, tomate concassé, vino blanco y velouté, se le denomina:",
+      "opciones": {
+        "A": "Nicoise.",
+        "B": "Duglére.",
+        "C": "Florentina.",
+        "D": "Dubarry."
+      },
+      "correcta": "B"
+    },
+    {
+      "numero": 65,
+      "enunciado": "Las guarniciones se clasifican en:",
+      "opciones": {
+        "A": "Al vapor y salteadas.",
+        "B": "Completas y simples.",
+        "C": "Rehogadas, fritas y asadas.",
+        "D": "Simples y compuestas."
+      },
+      "correcta": "D"
+    },
+    {
+      "numero": 66,
+      "enunciado": "¿Qué guarnición se compone de espinacas salteadas con mantequilla o hechas a la crema y se utiliza generalmente para pescados?",
+      "opciones": {
+        "A": "Forestiere.",
+        "B": "Clamart.",
+        "C": "Florentina.",
+        "D": "Chipolata."
+      },
+      "correcta": "C"
+    },
+    {
+      "numero": 67,
+      "enunciado": "Según su corte, qué patatas de similares características a las patatas Anna, se asan al horno con incorporación de juliana de cebolla:",
+      "opciones": {
+        "A": "Miñonetas.",
+        "B": "Batalla.",
+        "C": "Makario.",
+        "D": "Panadera."
+      },
+      "correcta": "D"
+    },
+    {
+      "numero": 68,
+      "enunciado": "A qué temperatura mínima se debe producir la ultracongelación:",
+      "opciones": {
+        "A": "-40 °C.",
+        "B": "-25 °C.",
+        "C": "-30 °C.",
+        "D": "-18 °C."
+      },
+      "correcta": "A"
+    },
+    {
+      "numero": 69,
+      "enunciado": "De los siguientes dulces, ¿Cuál es típico de El Valle de Hecho?",
+      "opciones": {
+        "A": "Piedrecicas del calvario.",
+        "B": "Pastel ruso.",
+        "C": "Chesitas.",
+        "D": "Crespillos."
+      },
+      "correcta": "C"
+    },
+    {
+      "numero": 70,
+      "enunciado": "Cuál es el ingrediente principal para la elaboración de los Crespillos:",
+      "opciones": {
+        "A": "Melocotón de Calanda.",
+        "B": "Hojas de borraja.",
+        "C": "Frutos secos.",
+        "D": "Yema de huevo."
+      },
+      "correcta": "B"
+    },
+    {
+      "numero": 71,
+      "enunciado": "El producto obtenido de separar el suero de la leche por medio de fermentos, después de hecho el queso, quedando éste en forma coagulada, recibe el nombre de:",
+      "opciones": {
+        "A": "Requesón.",
+        "B": "Queso fresco.",
+        "C": "Crema de queso.",
+        "D": "Queso tierno."
+      },
+      "correcta": "A"
+    },
+    {
+      "numero": 72,
+      "enunciado": "Características de materias primas empleadas en pastelería. Indique la INCORRECTA.",
+      "opciones": {
+        "A": "El huevo mejora el volumen y la textura.",
+        "B": "La harina es un ingrediente estructural.",
+        "C": "La grasa ayuda a extraer la humedad del producto final.",
+        "D": "La gelatina da cuerpo firme y textura suave."
+      },
+      "correcta": "C"
+    },
+    {
+      "numero": 73,
+      "enunciado": "De los referidos, qué porcentaje de materia grasa debe tener como mínimo una nata utilizada en pastelería:",
+      "opciones": {
+        "A": "32%",
+        "B": "18%",
+        "C": "24%",
+        "D": "15%"
+      },
+      "correcta": "A"
+    },
+    {
+      "numero": 74,
+      "enunciado": "A unas claras de huevo montadas a punto de nieve, añadimos almíbar a chorrito lentamente, sin parar de batir, obtenemos:",
+      "opciones": {
+        "A": "Glasa real.",
+        "B": "Merengue Italiano.",
+        "C": "Merengue Suizo.",
+        "D": "Merengue francés."
+      },
+      "correcta": "B"
+    },
+    {
+      "numero": 75,
+      "enunciado": "Las Babas son pastelitos:",
+      "opciones": {
+        "A": "Bañados en leche.",
+        "B": "Empapados en jarabe.",
+        "C": "Con frutas escarchadas.",
+        "D": "Rellenos de crema Chantilly."
+      },
+      "correcta": "B"
+    },
+    {
+      "numero": 76,
+      "enunciado": "La climatología de España conlleva que más de la mitad de su territorio cultivable es para la producción de:",
+      "opciones": {
+        "A": "Cereales.",
+        "B": "Vid.",
+        "C": "Olivo.",
+        "D": "Cítricos."
+      },
+      "correcta": "A"
+    },
+    {
+      "numero": 77,
+      "enunciado": "¿Cuál de estos quesos NO tiene Denominación de Origen Protegida?",
+      "opciones": {
+        "A": "El queso Roncal.",
+        "B": "El queso Majorero.",
+        "C": "El queso Idiazábal.",
+        "D": "El queso de Tronchón."
+      },
+      "correcta": "D"
+    },
+    {
+      "numero": 78,
+      "enunciado": "Qué significa el término culinario CIVET:",
+      "opciones": {
+        "A": "Preparación de frutas con ácido cítrico.",
+        "B": "Sustancia que se obtiene de ciertas plantas.",
+        "C": "Preparación de carne de caza con su sangre y cebolla.",
+        "D": "Pez de agua dulce con carne blanca."
+      },
+      "correcta": "C"
+    },
+    {
+      "numero": 79,
+      "enunciado": "El termino culinario encolar consiste en:",
+      "opciones": {
+        "A": "Incorporar harina a un preparado líquido.",
+        "B": "Incorporar un espesante a un líquido caliente.",
+        "C": "Abrillantar con aceite un asado.",
+        "D": "Adicionar gelatina a un preparado líquido para que tome cuerpo y brillo."
+      },
+      "correcta": "D"
+    },
+    {
+      "numero": 80,
+      "enunciado": "Qué es la salmorreta:",
+      "opciones": {
+        "A": "Salsa para el salmón.",
+        "B": "Majado de ajo, perejil, cebolla y berenjena.",
+        "C": "Salsa típica de Málaga cuyo principal ingrediente es el aguacate.",
+        "D": "Salsa típica de Alicante compuesta de ajo, ñoras y tomate."
+      },
+      "correcta": "D"
+    },
+    {
+      "numero": 81,
+      "enunciado": "Qué significado tiene el término culinario aparejo:",
+      "opciones": {
+        "A": "Preparación de fruta picada para incorporarla a una masa.",
+        "B": "Unir la carne con una brida.",
+        "C": "Majado de ajo, perejil y pan tostado.",
+        "D": "Preparación homogénea más o menos líquida de varios ingredientes antes de su cocción."
+      },
+      "correcta": "D"
+    },
+    {
+      "numero": 82,
+      "enunciado": "Qué significa el término viura:",
+      "opciones": {
+        "A": "Variedad de uva blanca también llamada macabeo.",
+        "B": "Variedad de mejillón.",
+        "C": "Planta aromática.",
+        "D": "Ninguna de las anteriores es correcta."
+      },
+      "correcta": "A"
+    },
+    {
+      "numero": 83,
+      "enunciado": "Señale la respuesta correcta en relación a requisitos de temperatura de los productos alimenticios, según el RD 1021/2022:",
+      "opciones": {
+        "A": "La carne picada se podrá mantener a temperatura interna inferior a 3 °C.",
+        "B": "Una pera pelada se podrá mantener a temperatura inferior a 6 °C durante 24 horas.",
+        "C": "Una manzana cortada se podrá mantener a temperatura inferior a 8 °C durante 48 horas.",
+        "D": "Un melón cortado por la mitad se podrá mantener a temperatura comprendida entre 20-25 °C durante un tiempo máximo de 3 horas tras la realización del corte."
+      },
+      "correcta": "D"
+    },
+    {
+      "numero": 84,
+      "enunciado": "NO pertenecen al grupo de alimentos energéticos:",
+      "opciones": {
+        "A": "Legumbres secas.",
+        "B": "Azúcar, cereales y pastas.",
+        "C": "Tubérculos.",
+        "D": "Frutas y verduras."
+      },
+      "correcta": "D"
+    },
+    {
+      "numero": 85,
+      "enunciado": "Según el RD 1021/2022, una comida preparada refrigerada que se regenere deberá alcanzar:",
+      "opciones": {
+        "A": "Temperatura igual o superior a 74 °C durante al menos 15 segundos en el centro del alimento.",
+        "B": "Temperatura igual o superior a 70 °C durante al menos 15 segundos en el centro del alimento.",
+        "C": "Temperatura igual o superior a 74 °C durante al menos 10 segundos en el centro del alimento.",
+        "D": "Temperatura igual o superior a 65 °C durante al menos 15 segundos en el centro del alimento."
+      },
+      "correcta": "A"
+    },
+    {
+      "numero": 86,
+      "enunciado": "Para la restauración colectiva los ovoproductos ofrecen algunas ventajas frente al huevo con cáscara. Indique la INCORRECTA.",
+      "opciones": {
+        "A": "Manipulación compleja.",
+        "B": "Mayor versatilidad.",
+        "C": "Fácil empleo y dosificación.",
+        "D": "Control de la seguridad bacteriológica."
+      },
+      "correcta": "A"
+    },
+    {
+      "numero": 87,
+      "enunciado": "Las comidas preparadas destinadas a ser refrigeradas se someterán al siguiente tratamiento, según el RD 1021/2022:",
+      "opciones": {
+        "A": "La temperatura en el centro del producto deberá disminuir de 58 °C a 8 °C en menos de tres horas.",
+        "B": "La temperatura en el centro del producto deberá disminuir de 60 °C a 10 °C en menos de dos horas.",
+        "C": "La temperatura en el centro del producto deberá disminuir de 65 °C a 10 °C en más de cuatro horas.",
+        "D": "La temperatura en el centro del producto deberá disminuir de 63 °C a 8 °C en menos de cuatro horas."
+      },
+      "correcta": "B"
+    },
+    {
+      "numero": 88,
+      "enunciado": "¿Qué ventajas tiene la cocina hospitalaria centralizada?",
+      "opciones": {
+        "A": "No hay desperdicios de alimentos.",
+        "B": "Máxima higiene y reducción de costes.",
+        "C": "Mayor manipulación de los alimentos.",
+        "D": "Ninguna es correcta."
+      },
+      "correcta": "B"
+    },
+    {
+      "numero": 89,
+      "enunciado": "Gastronorm es un estándar de medidas en el sistema de catering, reguladas por la norma EN 631. ¿Qué medida tiene la medición básica estándar GN 1/1?",
+      "opciones": {
+        "A": "35 x 53 centímetros.",
+        "B": "32 x 55 centímetros.",
+        "C": "32.5 x 53 centímetros.",
+        "D": "32.5 x 55 centímetros."
+      },
+      "correcta": "C"
+    },
+    {
+      "numero": 90,
+      "enunciado": "Según el Reglamento sobre condiciones sanitarias en los establecimientos y actividades de comidas preparadas del Gobierno de Aragón, ¿en qué tipo y grupo están las cocinas centrales?",
+      "opciones": {
+        "A": "Tipo 1, grupo C.",
+        "B": "Tipo 1, grupo B.",
+        "C": "Tipo 2, grupo E.",
+        "D": "Tipo 2, grupo A."
+      },
+      "correcta": "C"
+    },
+    {
+      "numero": 91,
+      "enunciado": "En las freidoras discontinuas, ¿en cuál se consigue que el calor sobre el aceite sea más uniforme y menos agresivo?",
+      "opciones": {
+        "A": "En la de calentamiento giratorio.",
+        "B": "Calentamiento por espiral.",
+        "C": "Con cámara de agua.",
+        "D": "Calentamiento por aire."
+      },
+      "correcta": "B"
+    },
+    {
+      "numero": 92,
+      "enunciado": "¿Qué tipo de hornos distribuyen PEOR el calor y recuperan rápidamente la temperatura inferior tras abrir la puerta?",
+      "opciones": {
+        "A": "Horno de gas.",
+        "B": "Horno eléctrico.",
+        "C": "Horno de convección con resistencias.",
+        "D": "Horno regular eléctrico."
+      },
+      "correcta": "A"
+    },
+    {
+      "numero": 93,
+      "enunciado": "Señale la respuesta CORRECTA relativa a la conservación de un género cocinado y a los restos de un género cocinado:",
+      "opciones": {
+        "A": "El género cocinado no se debe mantener a temperatura ambiente, por riesgo de contaminación. Los restos sí porque se van a regenerar después, aunque no por mucho tiempo.",
+        "B": "Los restos de géneros aprovechables se regenerarán siempre antes de su elaboración.",
+        "C": "Los restos de géneros cocinados que se vayan a aprovechar tendrán el mismo tratamiento de conservación y manipulación que el género cocinado inicialmente.",
+        "D": "Los restos de géneros aprovechables estarán en refrigeración, pero a diferencia de un género cocinado, no podrán mantenerse congelados."
+      },
+      "correcta": "C"
+    },
+    {
+      "numero": 94,
+      "enunciado": "¿Qué bacterias patógenas NO son formadoras de esporas?",
+      "opciones": {
+        "A": "Escherichia Coli patógeno.",
+        "B": "Bacillus Cereus.",
+        "C": "Clostridium Perfringens.",
+        "D": "Clostridium Botulinum."
+      },
+      "correcta": "A"
+    },
+    {
+      "numero": 95,
+      "enunciado": "¿Qué tipo de gases inertes en atmósfera controlada se introducen en los productos de contenido medio de agua?",
+      "opciones": {
+        "A": "Ozono y óxido nitroso.",
+        "B": "Anhídrido carbónico y nitrógeno.",
+        "C": "Neón y monóxido de carbono.",
+        "D": "Hidrógeno y helio."
+      },
+      "correcta": "B"
+    },
+    {
+      "numero": 96,
+      "enunciado": "De qué organismo es función la elaboración de informes solicitados por los juzgados de lo social en caso de demanda por accidente de trabajo o enfermedad profesional:",
+      "opciones": {
+        "A": "De la Administración Pública.",
+        "B": "Comisión Nacional de Seguridad y Salud en el Trabajo.",
+        "C": "Instituto Nacional de Seguridad e Higiene en el Trabajo.",
+        "D": "Inspección de Trabajo y Seguridad Social."
+      },
+      "correcta": "D"
+    },
+    {
+      "numero": 97,
+      "enunciado": "Cuál es el arroz en el que se conserva parte del salvado, necesita 45 min de cocción y es rico en vitaminas y sales minerales:",
+      "opciones": {
+        "A": "Basmati.",
+        "B": "Integral.",
+        "C": "Bomba.",
+        "D": "Vaporizado."
+      },
+      "correcta": "B"
+    },
+    {
+      "numero": 98,
+      "enunciado": "A la acción de cortar las aletas con una tijera hacia la cabeza, se le llama:",
+      "opciones": {
+        "A": "Eviscerado.",
+        "B": "Desbarbado.",
+        "C": "Descabezado.",
+        "D": "Ninguna es correcta, quitar las aletas es parte de la acción del desescamado."
+      },
+      "correcta": "B"
+    },
+    {
+      "numero": 99,
+      "enunciado": "Son Denominación de Origen Protegida:",
+      "opciones": {
+        "A": "Arroz Calasparra, arroz Cinco Villas y arroz Delta del Ebro.",
+        "B": "Arroz Calasparra, arroz de Valencia y arroz Delta del Ebro.",
+        "C": "Arroz Cinco Villas y arroz de Valencia son C de Calidad Alimentaria.",
+        "D": "Son todos IGP menos el arroz Calasparra que es DOP de Murcia."
+      },
+      "correcta": "B"
+    },
+    {
+      "numero": 100,
+      "enunciado": "¿Qué cantidad diaria de proteína se recomienda para una dieta normal?",
+      "opciones": {
+        "A": "Entre 0,8 y 1 gramos por kilogramo de peso.",
+        "B": "Entre 1,5 y 2 gramos por kilogramo de peso.",
+        "C": "Entre 1,8 y 2,5 gramos por kilogramo de peso.",
+        "D": "Ninguna de las anteriores es correcta."
+      },
+      "correcta": "A"
+    },
+    {
+      "numero": 101,
+      "enunciado": "Según el RD 1021/2022 ¿Qué tratamiento se puede aplicar para matar las larvas de anisakis viables?",
+      "opciones": {
+        "A": "-5 °C durante un mínimo de 24h.",
+        "B": "-35 °C durante un mínimo de 15h.",
+        "C": "Alcanzar 50 °C en el centro del producto durante al menos 1 minuto.",
+        "D": "Todas las anteriores son correctas."
+      },
+      "correcta": "B",
+      "reserva": true
+    },
+    {
+      "numero": 102,
+      "enunciado": "Características de la cocina hospitalaria centralizada. Indique la INCORRECTA.",
+      "opciones": {
+        "A": "La ventilación podrá ser artificial o natural.",
+        "B": "Superficies recubiertas de materiales inocuos.",
+        "C": "Suelos antideslizantes sin inclinación.",
+        "D": "Espacio suficiente para la actividad a realizar."
+      },
+      "correcta": "C",
+      "reserva": true
+    },
+    {
+      "numero": 103,
+      "enunciado": "Un grado más de enfriamiento en la unidad frigorífica supone:",
+      "opciones": {
+        "A": "Hasta un 12% más de consumo.",
+        "B": "Hasta un 20% más de consumo.",
+        "C": "Hasta un 15% más de consumo.",
+        "D": "Hasta un 5% más de consumo."
+      },
+      "correcta": "D",
+      "reserva": true
+    },
+    {
+      "numero": 104,
+      "enunciado": "¿Cuál de los siguientes Planes Generales de Higiene se debe adjuntar obligatoriamente al registro sanitario en el momento de su trámite?",
+      "opciones": {
+        "A": "Certificación de proveedores.",
+        "B": "Eliminación de residuos y vertidos.",
+        "C": "Buenas prácticas de fabricación o de manejo.",
+        "D": "Ninguna de las anteriores es correcta."
+      },
+      "correcta": "D",
+      "reserva": true
+    },
+    {
+      "numero": 105,
+      "enunciado": "¿Cómo debe ser el pH de un detergente para que sea más efectivo por tener más capacidad de arrastre y de eliminar materia orgánica?",
+      "opciones": {
+        "A": "PH alcalino.",
+        "B": "PH neutro.",
+        "C": "PH ácido.",
+        "D": "El pH no afecta a la eficacia de los detergentes."
+      },
+      "correcta": "A",
+      "reserva": true
+    },
+    {
+      "numero": 106,
+      "enunciado": "El servicio de hostelería en los hospitales del Servicio Aragonés de Salud depende de:",
+      "opciones": {
+        "A": "Dirección de dietética.",
+        "B": "Dirección de gestión y servicios generales.",
+        "C": "Dirección de enfermería y nutrición.",
+        "D": "Dirección de medicina endocrinología."
+      },
+      "correcta": "B",
+      "reserva": true
+    },
+    {
+      "numero": 107,
+      "enunciado": "¿En qué tipo de vacío se inyecta un gas inerte o mezcla de gases nobles una vez realizado el vacío?",
+      "opciones": {
+        "A": "Vacío de un producto caliente.",
+        "B": "Vacío continuado.",
+        "C": "Vacío compensado.",
+        "D": "Vacío normal."
+      },
+      "correcta": "C",
+      "reserva": true
+    },
+    {
+      "numero": 108,
+      "enunciado": "Según la Guía de buenas prácticas higiénico sanitarias para la venta local en Aragón, las etapas para una correcta desinfección son:",
+      "opciones": {
+        "A": "Enjuagado o prelavado con agua → limpieza con agua y detergente → aclarado → desinfección → aclarado → escurrido y secado.",
+        "B": "Enjuagado o prelavado con agua → limpieza con agua y detergente → desinfección → secado → aclarado.",
+        "C": "Enjuagado o prelavado con agua → limpieza con agua y detergente → aclarado → escurrido y secado.",
+        "D": "Limpieza con agua y detergente → aclarado → desinfección → secado."
+      },
+      "correcta": "A",
+      "reserva": true
+    },
+    {
+      "numero": 109,
+      "enunciado": "¿Qué cuchillo utilizaremos para cortar carnes con huesos no duros?",
+      "opciones": {
+        "A": "Macheta.",
+        "B": "Gubia.",
+        "C": "Cuchillo deshuesador.",
+        "D": "Cuchillo de golpe."
+      },
+      "correcta": "D",
+      "reserva": true
+    },
+    {
+      "numero": 110,
+      "enunciado": "A efectos de una mejor identificación de las distintas categorías de arroz, las etiquetas utilizadas o el fondo sobre el que se imprimen directamente sobre el envase los datos, son:",
+      "opciones": {
+        "A": "Rojo categoría I, amarillo categoría II, verde categoría Extra.",
+        "B": "Verde categoría Extra, rojo categoría II, amarillo categoría I.",
+        "C": "Rojo categoría Extra, verde categoría I y amarillo categoría II.",
+        "D": "Verde categoría I, rojo categoría II y amarillo categoría Extra."
+      },
+      "correcta": "C",
+      "reserva": true
+    }
+  ]
+}

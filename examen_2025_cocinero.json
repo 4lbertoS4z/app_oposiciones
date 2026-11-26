@@ -1,0 +1,1356 @@
+{
+  "nombre": "Cocinero SALUD Aragón 2025",
+  "anio": 2025,
+  "fecha_prueba": "2025-11-23",
+  "penalizacion_error": 0.3333,
+  "preguntas": [
+    {
+      "numero": 1,
+      "enunciado": "Según el art.63 de la Ley General de Sanidad, el marco territorial de la atención primaria de salud donde se desarrollan las actividades sanitarias de los centros de salud, centros integrales de atención primaria, se denomina:",
+      "opciones": {
+        "A": "Zona básica de salud.",
+        "B": "Área de Salud.",
+        "C": "Servicio de Salud.",
+        "D": "Ninguno de los anteriores."
+      },
+      "correcta": "A",
+      "tema": "Parte común",
+      "bloquear_orden": true
+    },
+    {
+      "numero": 2,
+      "enunciado": "¿Qué es un acto administrativo?",
+      "opciones": {
+        "A": "Decisión individual o general de la Administración que produce efectos jurídicos directos sobre los interesados.",
+        "B": "Cualquier recomendación informal emitida por la Administración sin efectos legales.",
+        "C": "Sólo decisiones internas de los funcionarios sin repercusión sobre ciudadanos.",
+        "D": "Propuesta de actuación de la Administración que requiere aceptación del ciudadano."
+      },
+      "correcta": "A",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 3,
+      "enunciado": "Según el Plan Integral para la Gestión de la Diversidad en Aragón, ¿cuál es uno de los principios que lo inspiran?",
+      "opciones": {
+        "A": "La jerarquía cultural.",
+        "B": "La neutralidad lingüística.",
+        "C": "La equidad.",
+        "D": "La supremacía identitaria."
+      },
+      "correcta": "C",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 4,
+      "enunciado": "¿Qué función tiene el Rey según la Constitución Española?",
+      "opciones": {
+        "A": "Dirigir la política internacional.",
+        "B": "Arbitrar y moderar el funcionamiento regular de las instituciones.",
+        "C": "Aprobar los presupuestos generales del Estado.",
+        "D": "Nombrar a los jueces del Tribunal Supremo."
+      },
+      "correcta": "B",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 5,
+      "enunciado": "¿Cuál de las siguientes normas tiene mayor jerarquía en el ordenamiento jurídico español?",
+      "opciones": {
+        "A": "Ley orgánica.",
+        "B": "Ley ordinaria.",
+        "C": "Constitución.",
+        "D": "Real Decreto."
+      },
+      "correcta": "C",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 6,
+      "enunciado": "Según el art.71.42 del Estatuto de Autonomía de Aragón, la biotecnología, la biomedicina y la genética es una competencia de la Comunidad Autónoma de Aragón:",
+      "opciones": {
+        "A": "Exclusiva.",
+        "B": "Compartida.",
+        "C": "Motivada.",
+        "D": "Es una competencia no transferida, es materia propiamente estatal."
+      },
+      "correcta": "A",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 7,
+      "enunciado": "¿Qué factores explican los desequilibrios demográficos en Aragón?",
+      "opciones": {
+        "A": "Migración hacia núcleos urbanos, envejecimiento poblacional y despoblación rural.",
+        "B": "Alta natalidad en todas las comarcas, lo que equilibra la distribución de población.",
+        "C": "La concentración de población en áreas agrícolas y montañosas del norte.",
+        "D": "Desigual desarrollo económico regional y escasa inmigración internacional."
+      },
+      "correcta": "A",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 8,
+      "enunciado": "¿Cómo se distribuyen los recursos naturales en Aragón?",
+      "opciones": {
+        "A": "Zonas montañosas del norte con bosques y agua abundante; llanuras centrales con cultivos extensivos; sur más árido con minería y agricultura adaptada.",
+        "B": "Los recursos naturales se distribuyen homogéneamente por todo Aragón.",
+        "C": "Solo las zonas rurales tienen recursos naturales, mientras que Zaragoza carece de ellos.",
+        "D": "Aragón carece de recursos hídricos y forestales significativos."
+      },
+      "correcta": "A",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 9,
+      "enunciado": "¿Cuál de las siguientes expresiones se considera un valor superior en el ordenamiento jurídico según el artículo 1 de la Constitución Española?",
+      "opciones": {
+        "A": "Seguridad nacional.",
+        "B": "Pluralismo político.",
+        "C": "Productividad económica.",
+        "D": "Neutralidad religiosa."
+      },
+      "correcta": "B",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 10,
+      "enunciado": "El artículo 14 de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, establece que los trabajadores tienen derecho a una protección eficaz en materia de seguridad y salud, lo que implica...:",
+      "opciones": {
+        "A": "La facultad de despedir al empresario si no cumple.",
+        "B": "Un derecho subjetivo sin efectos prácticos.",
+        "C": "El derecho a paralizar unilateralmente la actividad productiva.",
+        "D": "El derecho a exigir medidas de protección adecuadas."
+      },
+      "correcta": "D",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 11,
+      "enunciado": "Según el artículo 3 de la Ley 4/2018, de 19 de abril, de Identidad y Expresión de Género e Igualdad Social y no Discriminación en Aragón, ¿cuál es el objeto de la ley?",
+      "opciones": {
+        "A": "Garantizar el derecho a la identidad y expresión de género sin discriminación.",
+        "B": "Establecer medidas fiscales para el colectivo LGTBI.",
+        "C": "Proteger el derecho a la nacionalidad.",
+        "D": "Regular la adopción internacional."
+      },
+      "correcta": "A",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 12,
+      "enunciado": "¿Cuál de los siguientes es uno de los principios de funcionamiento del Servicio Aragonés de Salud?",
+      "opciones": {
+        "A": "Centralización administrativa.",
+        "B": "Exclusividad hospitalaria.",
+        "C": "Humanización de los servicios.",
+        "D": "La coordinación del transporte sanitario."
+      },
+      "correcta": "C",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 13,
+      "enunciado": "Según el art.14 Ley General de Sanidad, la facultad de elección de médico en Atención Primaria, se podrá elegir en el conjunto de la ciudad en los núcleos de población de más de:",
+      "opciones": {
+        "A": "250.000 habitantes",
+        "B": "150.000 habitantes",
+        "C": "50.000 habitantes",
+        "D": "100.000 habitantes"
+      },
+      "correcta": "A",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 14,
+      "enunciado": "Según la Ley 55/2003 del Estatuto Marco, ¿cuál NO es una categoría de personal estatutario?",
+      "opciones": {
+        "A": "Personal sanitario diplomado.",
+        "B": "Personal de gestión y servicios.",
+        "C": "Personal técnico superior.",
+        "D": "Personal sanitario no titulado."
+      },
+      "correcta": "D",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 15,
+      "enunciado": "¿Cuáles son las principales características geográficas de Aragón?",
+      "opciones": {
+        "A": "Predominan los Pirineos al norte, el Sistema Ibérico al sur y una zona central de meseta; ríos importantes como el Ebro atraviesan la comunidad.",
+        "B": "La región es llana en su totalidad, sin relieve montañoso, y los ríos son escasos.",
+        "C": "Aragón tiene llanuras al sur y montaña solo en el extremo norte, sin influencia de grandes ríos.",
+        "D": "La geografía se caracteriza por zonas costeras mediterráneas y valles interiores."
+      },
+      "correcta": "A",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 16,
+      "enunciado": "¿Qué es la disfagia?",
+      "opciones": {
+        "A": "Dificultad o imposibilidad de tragar los alimentos.",
+        "B": "Alteraciones del aparato digestivo que provocan flatulencias.",
+        "C": "Dificultad para masticar los alimentos.",
+        "D": "Todas las respuestas son correctas."
+      },
+      "correcta": "A",
+      "tema": "Parte específica",
+      "bloquear_orden": true
+    },
+    {
+      "numero": 17,
+      "enunciado": "¿Qué líquido utiliza el Baño María?",
+      "opciones": {
+        "A": "El aceite de girasol.",
+        "B": "El aceite de oliva.",
+        "C": "El agua.",
+        "D": "Ninguna de las anteriores es correcta."
+      },
+      "correcta": "C",
+      "tema": "Parte específica",
+      "bloquear_orden": true
+    },
+    {
+      "numero": 18,
+      "enunciado": "¿Cuál es la definición de seguridad alimentaria según la Organización Mundial de la Salud?",
+      "opciones": {
+        "A": "Conjunto de medidas necesarias para asegurar la salubridad, inocuidad y consumo sostenible de los productos destinados a la alimentación en todas las etapas de su preparación.",
+        "B": "Conjunto de medidas necesarias para asegurar la salubridad, inocuidad y buen estado de los productos destinados a la alimentación, en todas las etapas de su preparación.",
+        "C": "Conjunto de medidas necesarias para asegurar la salubridad, inocuidad y consumo sostenible de los productos destinados a la alimentación aumentando la atención crítica en la última etapa de su preparación.",
+        "D": "Conjunto de medidas necesarias para asegurar la salubridad, inocuidad y buen estado de los productos destinados a la alimentación aumentando la atención crítica en la última etapa de su preparación."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 19,
+      "enunciado": "Atendiendo a las recomendaciones en nutrición, señala el correcto equilibrio de nutrientes en un adulto.",
+      "opciones": {
+        "A": "50-55% de grasas.",
+        "B": "12-15 % de proteínas.",
+        "C": "65-70% de glúcidos.",
+        "D": "Ninguna es correcta."
+      },
+      "correcta": "B",
+      "tema": "Parte específica",
+      "bloquear_orden": true
+    },
+    {
+      "numero": 20,
+      "enunciado": "¿Qué es el Royal para consomés?",
+      "opciones": {
+        "A": "Una guarnición con flan de huevo aromatizado.",
+        "B": "Un postre.",
+        "C": "Una guarnición de verduras.",
+        "D": "Un método de cocción."
+      },
+      "correcta": "A",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 21,
+      "enunciado": "¿Cuál es el reglamento de la Comisión Europea que regula la formación en manipulación de alimentos?",
+      "opciones": {
+        "A": "Reglamento 815/2008 del Consejo del 20 de mayo.",
+        "B": "Reglamento 852/2004 del Consejo del 24 de abril.",
+        "C": "Ley 17/2009 del Consejo del 18 de diciembre.",
+        "D": "Ninguna de las anteriores es correcta."
+      },
+      "correcta": "B",
+      "tema": "Parte específica",
+      "bloquear_orden": true
+    },
+    {
+      "numero": 22,
+      "enunciado": "De todas ellas, cuál NO es una función del Servicio de Medicina Preventiva:",
+      "opciones": {
+        "A": "Control microbiológico de los alimentos.",
+        "B": "Vigilancia de la salud del personal.",
+        "C": "Control de la adquisición de los alimentos.",
+        "D": "Estudio de los accidentes de trabajo y de las enfermedades profesionales."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 23,
+      "enunciado": "¿Qué son los indicadores de Calidad?",
+      "opciones": {
+        "A": "Los criterios mínimos que se deben cumplir a lo largo del proceso y el producto final.",
+        "B": "El documento donde se desarrolla el plan de calidad.",
+        "C": "La descripción de la manera de proceder.",
+        "D": "La cuantificación de los riesgos."
+      },
+      "correcta": "A",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 24,
+      "enunciado": "¿Qué es una sartén abatible?",
+      "opciones": {
+        "A": "Un generador de calor.",
+        "B": "Un instrumento medidor.",
+        "C": "Es una maquinaria de cocina que sólo sirve para freír.",
+        "D": "Ninguna de las anteriores es correcta."
+      },
+      "correcta": "A",
+      "tema": "Parte específica",
+      "bloquear_orden": true
+    },
+    {
+      "numero": 25,
+      "enunciado": "¿Qué alimento NO goza en Aragón de la Denominación de Origen Protegida DOP?",
+      "opciones": {
+        "A": "Ternasco de Aragón.",
+        "B": "Melocotón de Calanda.",
+        "C": "Aceite Sierra del Moncayo.",
+        "D": "Cebolla Fuentes de Ebro."
+      },
+      "correcta": "A",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 26,
+      "enunciado": "¿Para qué sirve el sistema APPCC?",
+      "opciones": {
+        "A": "Es un instrumento para regular los procesos de venta.",
+        "B": "Es un sistema de control de turnos de personal.",
+        "C": "Es un instrumento para lograr niveles elevados de seguridad alimentaria.",
+        "D": "Es un instrumento de prevención de riesgos laborales."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 27,
+      "enunciado": "¿Qué indican las «frases R» en la etiqueta de un producto de limpieza?",
+      "opciones": {
+        "A": "Producto desincrustante.",
+        "B": "Composición de la fórmula.",
+        "C": "Recomendaciones de uso.",
+        "D": "Riesgo de seguridad."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 28,
+      "enunciado": "¿Cuál de los siguientes alimentos no contiene gluten?",
+      "opciones": {
+        "A": "Pan de mijo.",
+        "B": "Tortitas de triticale.",
+        "C": "Pan de cebada.",
+        "D": "Macarrones de camut."
+      },
+      "correcta": "A",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 29,
+      "enunciado": "¿Qué tipo de producto es un bote de caviar?",
+      "opciones": {
+        "A": "No perecedero.",
+        "B": "Conserva.",
+        "C": "Semiconserva.",
+        "D": "Producto fresco."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 30,
+      "enunciado": "¿Con qué símbolo se representa la marca de Calidad Turística?",
+      "opciones": {
+        "A": "«Marca C».",
+        "B": "«Marca T».",
+        "C": "«Marca Q».",
+        "D": "«Marca N»."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 31,
+      "enunciado": "De los siguientes productos, ¿Cuál NO es un alérgeno de obligada declaración?",
+      "opciones": {
+        "A": "Leche.",
+        "B": "Centeno.",
+        "C": "Tomate.",
+        "D": "Pacanas."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 32,
+      "enunciado": "El Código Alimentario Español, define como azúcar glacé:",
+      "opciones": {
+        "A": "Mezcla de azúcar en polvo con agua.",
+        "B": "Mezcla de azúcar en polvo con fécula de maíz o arroz.",
+        "C": "Mezcla de azúcar en polvo con harina de trigo.",
+        "D": "Disolución de azúcar refinado con jarabe."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 33,
+      "enunciado": "Señala cuál de los siguientes es un material de cocción y NO de conservación.",
+      "opciones": {
+        "A": "Acero negro.",
+        "B": "Cobre.",
+        "C": "Acero inoxidable.",
+        "D": "Aluminio."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 34,
+      "enunciado": "¿Qué función cumple principalmente el intestino delgado en el proceso digestivo?",
+      "opciones": {
+        "A": "Producción de enzimas digestivas.",
+        "B": "Digestión mecánica de los alimentos.",
+        "C": "Absorción de nutrientes.",
+        "D": "Almacenamiento de agua y electrolitos."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 35,
+      "enunciado": "La moledora-refinadora se utiliza para:",
+      "opciones": {
+        "A": "Moler aceitunas.",
+        "B": "Picar hortalizas.",
+        "C": "Moler almendras.",
+        "D": "Machacar ajos."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 36,
+      "enunciado": "¿Qué compuesto químico se encuentra en los alimentos fermentados y curados?",
+      "opciones": {
+        "A": "Triptamicina.",
+        "B": "Tiramina.",
+        "C": "Fenitilamina.",
+        "D": "Ninguna de las anteriores es correcta."
+      },
+      "correcta": "B",
+      "tema": "Parte específica",
+      "bloquear_orden": true
+    },
+    {
+      "numero": 37,
+      "enunciado": "Dos variedades de aceitunas típicas de Aragón:",
+      "opciones": {
+        "A": "Hojiblanca y empeltre.",
+        "B": "Picual y arbequina.",
+        "C": "Picual y hojiblanca.",
+        "D": "Empeltre y arbequina."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 38,
+      "enunciado": "¿Para qué se utiliza el plato testigo en el control de calidad de alimentos?",
+      "opciones": {
+        "A": "Para verificar el sabor de los alimentos antes de servirlos.",
+        "B": "Para evaluar la presentación y calidad del plato por los supervisores.",
+        "C": "Para conservar una muestra de alimento servido y analizarla en caso de brote de enfermedades.",
+        "D": "Para calcular el valor nutricional exacto de cada plato servido."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 39,
+      "enunciado": "¿Cómo se denomina la aparición en dos o más personas en un mismo lugar, de una enfermedad debido a una infección?",
+      "opciones": {
+        "A": "Toxiinfección.",
+        "B": "Brote epidemiológico.",
+        "C": "Epidemia.",
+        "D": "Infección abiótica."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 40,
+      "enunciado": "¿Qué diferencia hay entre una lata de anchoas y una lata de sardinas?",
+      "opciones": {
+        "A": "La lata de anchoas necesita refrigeración y la de sardinas no.",
+        "B": "La lata de anchoas dura más tiempo.",
+        "C": "La lata de sardinas necesita refrigeración y la de anchoas no.",
+        "D": "La lata de sardinas dura menos tiempo que la de anchoas."
+      },
+      "correcta": "A",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 41,
+      "enunciado": "¿Cuál de los siguientes contaminantes NO es una bacteria?",
+      "opciones": {
+        "A": "Norwalk.",
+        "B": "Clostridium botulinum.",
+        "C": "Estafilococo.",
+        "D": "Campylobacter."
+      },
+      "correcta": "A",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 42,
+      "enunciado": "De las siguientes opciones, señale la respuesta correcta.",
+      "opciones": {
+        "A": "Uperización. Someter un líquido a una temperatura de 75ºC durante 2 segundos.",
+        "B": "Pasteurización. Someter un líquido a temperatura de 150ºC durante 15 segundos.",
+        "C": "Liofilización. Desecación en la que se produce el paso de sólido a gas.",
+        "D": "Ahumado en frío. Exponer un producto a la acción del humo a una temperatura entre 100 y 130ºC."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 43,
+      "enunciado": "Señale el método INCORRECTO de conservación.",
+      "opciones": {
+        "A": "Salmuera seca y salmuera liquida.",
+        "B": "Ahumado en frio y ahumado en caliente.",
+        "C": "Compota: Conservar frutas en agua.",
+        "D": "Escabeche: Alimentos de origen animal crudos, cocinados o fritos a la acción del vinagre, sal y otros condimentos."
+      },
+      "correcta": "C",
+      "tema": "Parte específica",
+      "respuesta_hoja_tribunal": "D",
+      "corregida_manualmente": true
+    },
+    {
+      "numero": 44,
+      "enunciado": "En una dieta hipo sódica está contraindicado el consumo de:",
+      "opciones": {
+        "A": "Pescado.",
+        "B": "Carne.",
+        "C": "Embutidos.",
+        "D": "Plátano."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 45,
+      "enunciado": "¿Qué es el método FIFO?",
+      "opciones": {
+        "A": "Lo último que entra es lo primero que sale.",
+        "B": "Lo primero que sale es lo último que entra.",
+        "C": "Lo primero que entra es lo primero que sale.",
+        "D": "Ninguna de las anteriores es correcta."
+      },
+      "correcta": "C",
+      "tema": "Parte específica",
+      "bloquear_orden": true
+    },
+    {
+      "numero": 46,
+      "enunciado": "Las bacterias se desarrollan bajo ciertas condiciones. ¿cuál no es una condición favorable para su desarrollo?",
+      "opciones": {
+        "A": "La humedad por encima del 15%.",
+        "B": "La presencia de aire.",
+        "C": "El aire en movimiento.",
+        "D": "La temperatura a +70ºC."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 47,
+      "enunciado": "De las siguientes frutas, ¿cuál tiene más vitamina C por cada 100 gramos de producto?",
+      "opciones": {
+        "A": "Papaya.",
+        "B": "Kiwi.",
+        "C": "Naranja.",
+        "D": "Guayaba."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 48,
+      "enunciado": "Las mesas de trabajo en una cocina, deben fregarse:",
+      "opciones": {
+        "A": "Con agua jabonosa, enjuagarse con agua limpia y aplicar desinfectante.",
+        "B": "Con agua jabonosa, enjuagarse con agua limpia, aplicar desinfectante y volver a aclarar.",
+        "C": "Con agua, lejía y enjuagarse con agua limpia.",
+        "D": "Con agua jabonosa, y enjuagarse con agua limpia."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 49,
+      "enunciado": "Las siglas del Sistema ISO significan:",
+      "opciones": {
+        "A": "International Organization for Standardization.",
+        "B": "International Objetive of Science.",
+        "C": "International Observation for Standardization.",
+        "D": "Implant Ordinary of Significant."
+      },
+      "correcta": "A",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 50,
+      "enunciado": "En una cocina hospitalaria, qué ventaja se debe valorar en la cocción al vapor:",
+      "opciones": {
+        "A": "Cuece mejor los alimentos.",
+        "B": "Reduce la pérdida de nutrientes en disolución.",
+        "C": "Reduce gastos de energía.",
+        "D": "No tiene ninguna ventaja."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 51,
+      "enunciado": "Los registros del plan de APPCC se guardarán:",
+      "opciones": {
+        "A": "Como mínimo durante cinco años.",
+        "B": "Como máximo durante cinco años.",
+        "C": "Como mínimo durante dos años.",
+        "D": "Como máximo durante tres años."
+      },
+      "correcta": "A",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 52,
+      "enunciado": "¿Cuál de los siguientes NO es un principio general de prevención de riesgos laborales?",
+      "opciones": {
+        "A": "La prevención de los riesgos profesionales para la protección de la seguridad y de la salud.",
+        "B": "La eliminación o disminución de los riesgos derivados del trabajo.",
+        "C": "La prevención y eliminación de los riesgos psicosociales derivados del trabajo.",
+        "D": "La información, la consulta, la participación equilibrada y la formación de los trabajadores en materia preventiva."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 53,
+      "enunciado": "¿Qué es el retinol?",
+      "opciones": {
+        "A": "Una proteína.",
+        "B": "Vitamina A.",
+        "C": "Vitamina E.",
+        "D": "Vitamina C."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 54,
+      "enunciado": "¿Cuál de los siguientes esquemas de distribución NO mejora el principio de marcha adelante en una cocina centralizada hospitalaria?",
+      "opciones": {
+        "A": "Lineal.",
+        "B": "En L.",
+        "C": "En U.",
+        "D": "Circular."
+      },
+      "correcta": "A",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 55,
+      "enunciado": "¿Por qué se produce el escorbuto?",
+      "opciones": {
+        "A": "Por exceso de vitamina C en la dieta.",
+        "B": "Por una dieta deficitaria en vitamina C.",
+        "C": "Por exceso de vitamina D en la dieta.",
+        "D": "Por una dieta deficitaria en vitamina D."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 56,
+      "enunciado": "Según el Reglamento Europeo sobre la comercialización del aceite en Europa, ¿cuántas clases de aceite hay establecidos?.",
+      "opciones": {
+        "A": "5.",
+        "B": "8.",
+        "C": "6.",
+        "D": "3."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 57,
+      "enunciado": "La aleación de acero y cromo o cromo-níquel, se corresponde con:",
+      "opciones": {
+        "A": "El cobre.",
+        "B": "El aluminio.",
+        "C": "El hierro fundido.",
+        "D": "El acero inoxidable."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 58,
+      "enunciado": "La secuencia lógica de trabajo por la que va pasando un alimento desde su etapa más contaminada hasta su consumo:",
+      "opciones": {
+        "A": "Principio de cruce de circuitos.",
+        "B": "Principio de marcha adelante.",
+        "C": "Medida correctora.",
+        "D": "Medida preventiva."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 59,
+      "enunciado": "Las necesidades proteicas en el anciano oscilan entre:",
+      "opciones": {
+        "A": "Entre el 30 y el 35% de aporte calórico.",
+        "B": "Entre el 20 y el 25% de aporte calórico.",
+        "C": "Entre el 12 y el 15% de aporte calórico.",
+        "D": "Entre el 35 y el 40% de aporte calórico."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 60,
+      "enunciado": "Si hablamos de alimentación por Sonda Gástrica, nos referimos a alimentación:",
+      "opciones": {
+        "A": "Oral.",
+        "B": "Enteral.",
+        "C": "Parental.",
+        "D": "Por deglución."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 61,
+      "enunciado": "La dieta Cetogénica, se caracteriza por ser:",
+      "opciones": {
+        "A": "Rica en Hidratos de Carbono.",
+        "B": "Con restricción de potasio.",
+        "C": "Rica en grasas.",
+        "D": "Pobre en grasas."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 62,
+      "enunciado": "¿Cómo se llama el corte de verdura en cubos de 1-2 mm?",
+      "opciones": {
+        "A": "Paisana.",
+        "B": "Mirepoix.",
+        "C": "Brunoise.",
+        "D": "Puente Nuevo."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 63,
+      "enunciado": "Un merengue francés se elabora con:",
+      "opciones": {
+        "A": "Claras de huevo montadas a las que se le añade almíbar lentamente.",
+        "B": "Claras de huevo montadas al baño maría, con azúcar disuelto previamente.",
+        "C": "Claras de huevo montadas a las que se les añade azúcar.",
+        "D": "Claras de huevo montadas a las que se les añade únicamente una pizca de sal."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 64,
+      "enunciado": "Las patatas verdes o germinadas deben desecharse porque producen un alcaloide tóxico llamado:",
+      "opciones": {
+        "A": "Miristicina.",
+        "B": "Estricnina.",
+        "C": "Solanina.",
+        "D": "Cianina."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 65,
+      "enunciado": "¿Cuál de estas hortalizas es un rizoma?",
+      "opciones": {
+        "A": "Patata.",
+        "B": "Jengibre.",
+        "C": "Hinojo.",
+        "D": "Batata."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 66,
+      "enunciado": "¿Qué tipos de ahumado existen a la hora de conservar el pescado?",
+      "opciones": {
+        "A": "Interior y exterior.",
+        "B": "Frío y caliente.",
+        "C": "Natural y artificial.",
+        "D": "Madera y carbón."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 67,
+      "enunciado": "¿Con qué otro nombre se le conoce al robalo?",
+      "opciones": {
+        "A": "Lenguado.",
+        "B": "Rodaballo.",
+        "C": "Jurel.",
+        "D": "Lubina."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 68,
+      "enunciado": "¿Cuál NO es un derecho de los trabajadores en materia de prevención de riesgos laborales?",
+      "opciones": {
+        "A": "Información, consulta y participación.",
+        "B": "Paralización de la actividad en caso de riesgo grave e inminente.",
+        "C": "Derecho a la protección eficaz frente a los riesgos laborales.",
+        "D": "Negarse a realizar tareas que no estén dentro de sus funciones ni relacionadas con su puesto"
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 69,
+      "enunciado": "¿Qué riesgo biológico debe evitarse especialmente al cocinar carne picada?",
+      "opciones": {
+        "A": "Toxoplasma",
+        "B": "Salmonella",
+        "C": "E. coli 0157",
+        "D": "Anisakis"
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 70,
+      "enunciado": "Según su clasificación, ¿cuál de estas NO es una categoría en las aves?",
+      "opciones": {
+        "A": "Categoría extra.",
+        "B": "Categoría A.",
+        "C": "Categoría B.",
+        "D": "Categoría C."
+      },
+      "correcta": "A",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 71,
+      "enunciado": "El ácido oleico es un:",
+      "opciones": {
+        "A": "Ácido poliinsaturado.",
+        "B": "Ácido saturado.",
+        "C": "Ácido monoinsaturado.",
+        "D": "Ninguna de las anteriores es correcta."
+      },
+      "correcta": "C",
+      "tema": "Parte específica",
+      "bloquear_orden": true
+    },
+    {
+      "numero": 72,
+      "enunciado": "Sobre los huevos en cocotte, es FALSO que:",
+      "opciones": {
+        "A": "Es una palabra francesa que alude a un recipiente donde se hacen los huevos.",
+        "B": "Es una forma de cocción de los huevos.",
+        "C": "No se refiere a un huevo cocido, es una variedad repostera de huevos hechos con chocolate.",
+        "D": "La cazuela que se usa puede ser de hierro fundido esmaltado."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 73,
+      "enunciado": "En relación con el aceite de oliva lampante, señale la respuesta correcta:",
+      "opciones": {
+        "A": "Solo podrá ser consumido en crudo.",
+        "B": "No podrá ser destinado a uso alimentario.",
+        "C": "Deberá ser sometido a refinación previa para ser destinado a uso alimenterio.",
+        "D": "No será obligatorio ser refinado para uso alimentario, pero si filtrado."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 74,
+      "enunciado": "¿Cuál es la función principal de un fondo en cocina?",
+      "opciones": {
+        "A": "Ligar salsas.",
+        "B": "Realzar los azúcares de los alimentos.",
+        "C": "Sustituir varios ingredientes.",
+        "D": "Servir como base de un plato."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 75,
+      "enunciado": "¿Qué otro nombre tiene la gelatina vegetal?",
+      "opciones": {
+        "A": "Grenetina.",
+        "B": "Colapez.",
+        "C": "Gelatina china.",
+        "D": "Ninguna de las anteriores es correcta."
+      },
+      "correcta": "C",
+      "tema": "Parte específica",
+      "bloquear_orden": true
+    },
+    {
+      "numero": 76,
+      "enunciado": "Variedad de patata que, por sus propiedades, es ideal para freír.",
+      "opciones": {
+        "A": "Desiree.",
+        "B": "Agria.",
+        "C": "Red Pontiac.",
+        "D": "Parmentier"
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 77,
+      "enunciado": "¿Cuál de los siguientes NO es un ingrediente del fondo blanco?",
+      "opciones": {
+        "A": "Cebolla.",
+        "B": "Huesos.",
+        "C": "Vino blanco.",
+        "D": "Puerro."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 78,
+      "enunciado": "La crema se diferencia del velouté en:",
+      "opciones": {
+        "A": "Nada, es lo mismo.",
+        "B": "Que la crema no lleva roux.",
+        "C": "Que la crema lleva roux.",
+        "D": "Que la velouté es una sopa."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 79,
+      "enunciado": "Si hacemos un puré de lentejas y arroz, estamos haciendo:",
+      "opciones": {
+        "A": "Esaú.",
+        "B": "Bretona.",
+        "C": "Chantilly.",
+        "D": "Parmentier."
+      },
+      "correcta": "A",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 80,
+      "enunciado": "¿Qué acidez debe tener el Aceite de oliva Virgen?",
+      "opciones": {
+        "A": "Un 4%.",
+        "B": "Un 3%.",
+        "C": "Mayor de 2º.",
+        "D": "Menor o igual a 2º."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 81,
+      "enunciado": "Las legumbres secas se clasifican en las siguientes categorías comerciales:",
+      "opciones": {
+        "A": "Especial, 1ª, 2ª y 3ª.",
+        "B": "Especial, 1ª y 2ª.",
+        "C": "Extra, I, II y III.",
+        "D": "Extra, I y II."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 82,
+      "enunciado": "¿Cuál de estas legumbres está entre los 14 alérgenos de declaración obligatoria?",
+      "opciones": {
+        "A": "Lentejas.",
+        "B": "Soja.",
+        "C": "Alubias.",
+        "D": "Garbanzos."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 83,
+      "enunciado": "¿Cuál es uno de los ingredientes más característicos del arroz emperatriz",
+      "opciones": {
+        "A": "Gelatina.",
+        "B": "Ñoras.",
+        "C": "Queso parmesano rallado.",
+        "D": "Guindas confitadas."
+      },
+      "correcta": "A",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 84,
+      "enunciado": "¿Cuál es la finalidad dietética de combinar el arroz con las lentejas en un mismo plato?",
+      "opciones": {
+        "A": "Para dar espesor al plato.",
+        "B": "Porque juntos forman una proteína completa y de alta calidad.",
+        "C": "Por tradición cultural.",
+        "D": "Para dar más sabor al plato."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 85,
+      "enunciado": "¿Qué vitaminas contiene el arroz integral?",
+      "opciones": {
+        "A": "Niacina.",
+        "B": "Vitamina E.",
+        "C": "Vitamina C.",
+        "D": "Acido fólico."
+      },
+      "correcta": "A",
+      "tema": "Parte específica",
+      "respuesta_hoja_tribunal": "C",
+      "corregida_manualmente": true
+    },
+    {
+      "numero": 86,
+      "enunciado": "¿Cuál de las siguientes pastas NO son rellenas?",
+      "opciones": {
+        "A": "Agnolotti.",
+        "B": "Fagottini.",
+        "C": "Capelletti.",
+        "D": "Bucatini."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 87,
+      "enunciado": "¿Qué método es el más adecuado para descongelar pescado?",
+      "opciones": {
+        "A": "Temperatura ambiente.",
+        "B": "En agua fría.",
+        "C": "En el microondas.",
+        "D": "En refrigeración."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 88,
+      "enunciado": "¿Qué tipo de cocción NO es adecuado para la culata de contra?",
+      "opciones": {
+        "A": "Hervido.",
+        "B": "Braseado.",
+        "C": "Estofado.",
+        "D": "Parrilla."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 89,
+      "enunciado": "¿Qué tipo de grasa puede calentarse a mayor temperatura sin que se produzca humo?",
+      "opciones": {
+        "A": "Manteca.",
+        "B": "Aceite de girasol.",
+        "C": "Aceite de oliva.",
+        "D": "Ghee."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 90,
+      "enunciado": "¿Cuál de estas afirmaciones NO es correcta respecto a la fritura?",
+      "opciones": {
+        "A": "Freír es un proceso de deshidratación del alimento.",
+        "B": "Freír es un proceso de absorción de aceite.",
+        "C": "Mezclar aceites hace que la fritura alcance temperaturas más altas.",
+        "D": "El alimento cambia de color debido a las reacciones de Maillard."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 91,
+      "enunciado": "¿Cuál de las siguientes guarniciones compuestas lleva como ingredientes patatas?",
+      "opciones": {
+        "A": "Dieppoise.",
+        "B": "Borgoña.",
+        "C": "Buena mujer.",
+        "D": "Cazadora."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 92,
+      "enunciado": "Dentro de las guarniciones simples de patata, existe la guarnición parmentier, ¿de qué ingredientes está compuesta?",
+      "opciones": {
+        "A": "Lleva la patata, leche y mantequilla. La mantequilla en la superficie formará costra.",
+        "B": "Lleva la patata, leche, mantequilla y huevo. El huevo en la superficie formará costra.",
+        "C": "Lleva la patata, leche, mantequilla y queso parmesano. El queso en la superficie formará costra.",
+        "D": "Lleva la patata, leche, mantequilla y queso mozzarella. El queso en la superficie formará costra."
+      },
+      "correcta": "A",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 93,
+      "enunciado": "Los productos congelados no cocinados, ¿a qué gama de productos alimentarios pertenece?",
+      "opciones": {
+        "A": "Primera Gama.",
+        "B": "Segunda Gama.",
+        "C": "Tercera Gama.",
+        "D": "Cuarta Gama."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 94,
+      "enunciado": "¿En qué casos es obligatoria la indicación de «fecha de congelación» en el etiquetado?",
+      "opciones": {
+        "A": "En todos los alimentos.",
+        "B": "En carnes congeladas, preparados cárnicos congelados y productos de la pesca no transformados congelados.",
+        "C": "Sólo en alimentos no envasados.",
+        "D": "Nunca es obligatoria."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 95,
+      "enunciado": "El pastel Biarritz es típico de :",
+      "opciones": {
+        "A": "San Sebastián.",
+        "B": "Barbastro.",
+        "C": "Jaca.",
+        "D": "Comarca del Maestrazgo."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 96,
+      "enunciado": "En relación con el concepto de «grasas concretas», señale la respuesta INCORRECTA:",
+      "opciones": {
+        "A": "Punto de fusión entre 45 y 50ºC.",
+        "B": "Masa sólida y homogénea.",
+        "C": "Destinadas al fin específico de utilizarlas en la elaboración de productos alimenticios.",
+        "D": "Constituidas por grasas comestibles refinadas."
+      },
+      "correcta": "A",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 97,
+      "enunciado": "El Pastel ruso, postre típico de Huesca. Señala la afirmación correcta:",
+      "opciones": {
+        "A": "Se elabora con margarina con un porcentaje de grasa entre el 60 y 80%.",
+        "B": "Se utiliza harina blanca de fuerza.",
+        "C": "Es apto para celiacos.",
+        "D": "Se le añade a la crema licor de vodka."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 98,
+      "enunciado": "En repostería conocemos como «Castigar»:",
+      "opciones": {
+        "A": "Añadir un ingrediente ácido a un almíbar.",
+        "B": "Dar más dobles de los debidos a una masa de hojaldre.",
+        "C": "Perforar una masa quebrada para realizar galletas y no suba.",
+        "D": "Cortar el hervor de la leche con mantequilla, para realizar una crema tipo chantilly."
+      },
+      "correcta": "A",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 99,
+      "enunciado": "¿Cómo se llama la reacción que es responsable del cambio de sabor, color y aroma en la elaboración de los alimentos?",
+      "opciones": {
+        "A": "Gelatinización.",
+        "B": "Oxidación.",
+        "C": "Emulsificación.",
+        "D": "De Maillard."
+      },
+      "correcta": "D",
+      "tema": "Parte específica",
+      "respuesta_hoja_tribunal": "C",
+      "corregida_manualmente": true
+    },
+    {
+      "numero": 100,
+      "enunciado": "¿Qué característica nutricional diferencia al trigo duro del trigo blando?",
+      "opciones": {
+        "A": "Menor contenido en proteínas.",
+        "B": "Menor contenido en gluten.",
+        "C": "Mayor proporción de hidratos simples.",
+        "D": "Mayor cantidad de proteínas."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 101,
+      "enunciado": "Dentro de la seguridad e higiene en el trabajo, ¿cómo definirías la palabra prevención?",
+      "opciones": {
+        "A": "Conjunto de actividades o medidas adoptadas o previstas en todas las fases de la actividad de la empresa con el fin de evitar y disminuir los riesgos derivados del trabajo.",
+        "B": "Conjunto de equipos o medios de trabajo proporcionados por la empresa para todas las fases de la actividad con el fin de evitar y disminuir los riesgos derivados del trabajo.",
+        "C": "Conjunto de equipos o medios de trabajo proporcionados por el empresario para todas las fases de la actividad con el fin de evitar y disminuir los riesgos derivados del trabajo.",
+        "D": "Conjunto de actividades o medidas adoptadas o previstas en todas las fases de la actividad de la empresa con el fin de disminuir los riesgos derivados del trabajo y las relaciones interprofesionales."
+      },
+      "correcta": "A",
+      "tema": "Parte específica",
+      "reserva": true
+    },
+    {
+      "numero": 102,
+      "enunciado": "¿Cuál de las siguientes es una legumbre oleaginosa?",
+      "opciones": {
+        "A": "Cacahuete.",
+        "B": "Haba.",
+        "C": "Guisante.",
+        "D": "Altramuz."
+      },
+      "correcta": "A",
+      "tema": "Parte específica",
+      "reserva": true
+    },
+    {
+      "numero": 103,
+      "enunciado": "¿Cuál de estos platos es un guiso con diferentes carnes y verduras?",
+      "opciones": {
+        "A": "Esqueixada.",
+        "B": "Marmitako.",
+        "C": "Puchero.",
+        "D": "Cadeirada."
+      },
+      "correcta": "C",
+      "tema": "Parte específica",
+      "reserva": true
+    },
+    {
+      "numero": 104,
+      "enunciado": "¿Con qué legumbre se elabora el pote asturiano?",
+      "opciones": {
+        "A": "Alubias pintas.",
+        "B": "Garbanzos.",
+        "C": "Fabes.",
+        "D": "Habas secas."
+      },
+      "correcta": "C",
+      "tema": "Parte específica",
+      "reserva": true
+    },
+    {
+      "numero": 105,
+      "enunciado": "¿Qué otro nombre recibe el ajopringue?",
+      "opciones": {
+        "A": "Ajo seco.",
+        "B": "Ajo pesquero.",
+        "C": "Ajo mataero.",
+        "D": "Ajo picón."
+      },
+      "correcta": "C",
+      "tema": "Parte específica",
+      "reserva": true
+    },
+    {
+      "numero": 106,
+      "enunciado": "¿Qué ingrediente da el nombre a la ensaimada?",
+      "opciones": {
+        "A": "Harina de maíz.",
+        "B": "Harina de trigo.",
+        "C": "Manteca.",
+        "D": "Mantequilla."
+      },
+      "correcta": "C",
+      "tema": "Parte específica",
+      "reserva": true
+    },
+    {
+      "numero": 107,
+      "enunciado": "¿Cómo se llama el fenómeno que evita que la comida se pegue en sartenes de acero inoxidable?",
+      "opciones": {
+        "A": "Combustión.",
+        "B": "Efecto Leidenfrost.",
+        "C": "Fenómeno de sublimación.",
+        "D": "Ninguna de las anteriores es correcta."
+      },
+      "correcta": "B",
+      "tema": "Parte específica",
+      "reserva": true,
+      "bloquear_orden": true
+    },
+    {
+      "numero": 108,
+      "enunciado": "Si se piden 5 kg de harina, ¿de qué unidad se trata?",
+      "opciones": {
+        "A": "Unidad de compra.",
+        "B": "Unidad de almacenaje.",
+        "C": "Unidad de entrega.",
+        "D": "Todas son correctas."
+      },
+      "correcta": "A",
+      "tema": "Parte específica",
+      "reserva": true,
+      "bloquear_orden": true
+    },
+    {
+      "numero": 109,
+      "enunciado": "¿Qué técnica de las siguientes es una técnica de cocción de pescado con poco aceite?",
+      "opciones": {
+        "A": "Escalfar.",
+        "B": "Freír.",
+        "C": "Crillar.",
+        "D": "Pochar."
+      },
+      "correcta": "D",
+      "tema": "Parte específica",
+      "reserva": true
+    },
+    {
+      "numero": 110,
+      "enunciado": "De los siguientes productos, ¿Cuál NO es un alérgeno de obligada declaración?",
+      "opciones": {
+        "A": "Leche desnatada.",
+        "B": "Lubina.",
+        "C": "Cebolla.",
+        "D": "Gambón."
+      },
+      "correcta": "C",
+      "tema": "Parte específica",
+      "reserva": true
+    }
+  ]
+}

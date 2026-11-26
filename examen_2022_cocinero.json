@@ -1,0 +1,1339 @@
+{
+  "nombre": "Oficial 1ª Cocinero - Comunidad Autónoma de Aragón 2022",
+  "anio": 2022,
+  "fecha_prueba": "2025-05-24",
+  "penalizacion_error": 0.3333,
+  "preguntas": [
+    {
+      "numero": 1,
+      "enunciado": "Según el artículo 3.1 de la Constitución Española de 1978:",
+      "opciones": {
+        "A": "El castellano es la lengua española oficial del Estado. Todos los españoles tienen el deber de conocerla y el derecho a usarla.",
+        "B": "El castellano, el catalán, el vasco y el gallego son las lenguas españolas oficiales del Estado. Todos los españoles tienen el deber de conocerlas y el derecho a usarlas.",
+        "C": "La riqueza de las distintas modalidades lingüísticas de España es un patrimonio cultural que no requiere de especial respeto y protección.",
+        "D": "España no tiene una lengua oficial, pudiendo utilizarse cualquier lengua de la Unión Europea."
+      },
+      "correcta": "A",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 2,
+      "enunciado": "Según el artículo 16.2 de la Constitución Española de 1978:",
+      "opciones": {
+        "A": "Nadie podrá ser obligado a declarar sobre su ideología, religión o creencias, excepto en caso de declaración del estado de sitio, alarma o excepción.",
+        "B": "Nadie podrá ser obligado a declarar sobre su ideología, religión o creencias.",
+        "C": "Nadie podrá ser obligado a declarar sobre su ideología, religión o creencias, excepto en caso de declaración del estado de sitio.",
+        "D": "La autoridad judicial o administrativa podrá obligar a los ciudadanos a declarar sobre su ideología, religión o creencias."
+      },
+      "correcta": "B",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 3,
+      "enunciado": "El artículo 1 de la Constitución Española de 1978 proclama que España se constituye en un Estado ______ y ______ de Derecho (indique las dos palabras que faltan):",
+      "opciones": {
+        "A": "Social y democrático.",
+        "B": "Plural y monárquico.",
+        "C": "Liberal y autonómico.",
+        "D": "Aconfesional y social."
+      },
+      "correcta": "A",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 4,
+      "enunciado": "¿Qué título de la Constitución Española de 1978 se dedica a la organización territorial del Estado?",
+      "opciones": {
+        "A": "El Título Preliminar.",
+        "B": "El Título VIII.",
+        "C": "El Título I.",
+        "D": "El Título II."
+      },
+      "correcta": "B",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 5,
+      "enunciado": "Según el artículo 32 del Estatuto de Autonomía de Aragón:",
+      "opciones": {
+        "A": "Son instituciones de la Comunidad Autónoma de Aragón el Rey, el Gobierno y el Presidente del Gobierno.",
+        "B": "Aragón contará con las instituciones que establezca una ley ordinaria.",
+        "C": "Aragón no necesita instituciones para su desarrollo.",
+        "D": "Son instituciones de la Comunidad Autónoma de Aragón las Cortes, el Presidente, el Gobierno o la Diputación General y el Justicia."
+      },
+      "correcta": "D",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 6,
+      "enunciado": "Según el artículo 42.1 del Estatuto de Autonomía de Aragón:",
+      "opciones": {
+        "A": "Las Cortes de Aragón ejercen la potestad legislativa.",
+        "B": "Las Cortes de Aragón ejercen la potestad ejecutiva.",
+        "C": "Las Cortes de Aragón ejercen la potestad judicial.",
+        "D": "Las Cortes de Aragón ejercen la potestad legislativa, ejecutiva y judicial."
+      },
+      "correcta": "A",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 7,
+      "enunciado": "¿Qué norma aprueba el vigente Estatuto de Autonomía de Aragón?",
+      "opciones": {
+        "A": "Ley 1/2000, de 1 de enero, de la autonomía aragonesa.",
+        "B": "Ley 5/2007, de 20 de abril, de Autonomía de Aragón.",
+        "C": "Ley Orgánica 5/2007, de 20 de abril, de reforma del Estatuto de Autonomía de Aragón.",
+        "D": "Ley Orgánica 25/2007, de 23 de abril."
+      },
+      "correcta": "C",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 8,
+      "enunciado": "Según el artículo 5 de la Constitución Española de 1978 la capital del Estado es:",
+      "opciones": {
+        "A": "La ciudad de Madrid.",
+        "B": "Cádiz.",
+        "C": "La villa de Madrid.",
+        "D": "El artículo 5 no se dedica a la capital del Estado."
+      },
+      "correcta": "C",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 9,
+      "enunciado": "Según el artículo 7 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público:",
+      "opciones": {
+        "A": "El personal laboral al servicio de las Administraciones públicas se rige, además de por la legislación laboral y por las demás normas convencionalmente aplicables, por los preceptos de este Estatuto que así lo dispongan.",
+        "B": "El personal laboral al servicio de las Administraciones públicas se rige únicamente por el Estatuto de los Trabajadores.",
+        "C": "El personal laboral al servicio de las Administraciones públicas se rige únicamente por el Estatuto Básico del Empleado Público.",
+        "D": "El personal laboral al servicio de las Administraciones públicas se rige únicamente por las normas que el gobierno de Aragón establezca en cada momento."
+      },
+      "correcta": "A",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 10,
+      "enunciado": "Según el artículo 8.3 del VIII Convenio Colectivo para el Personal Laboral de la Administración de la Comunidad Autónoma de Aragón, las retribuciones del personal comprendido en este Convenio están constituidas por:",
+      "opciones": {
+        "A": "Salario base, antigüedad y diversos complementos salariales.",
+        "B": "Salario base y complementos salariales.",
+        "C": "Sueldo base, complemento específico y complemento de destino.",
+        "D": "No se establecen las retribuciones, ya que dependen de cada contrato."
+      },
+      "correcta": "B",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 11,
+      "enunciado": "Según el Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público ¿Es personal laboral el que en virtud contrato de trabajo formalizado por escrito presta servicios retribuidos por las Administraciones Públicas?",
+      "opciones": {
+        "A": "Para el personal laboral no es necesario contrato de trabajo alguno.",
+        "B": "No.",
+        "C": "Sólo para el personal laboral fijo.",
+        "D": "Sí."
+      },
+      "correcta": "D",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 12,
+      "enunciado": "Según el artículo 8 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, los empleados públicos se clasifican en:",
+      "opciones": {
+        "A": "Personal funcionario y personal laboral.",
+        "B": "Funcionarios de carrera, funcionarios interinos, personal laboral, ya sea fijo, por tiempo indefinido o temporal y el personal eventual.",
+        "C": "Sólo el personal funcionario de carrera o interino y el personal eventual.",
+        "D": "Funcionarios de carrera, personal interino y personal laboral ya sea por tiempo indefinido o temporal."
+      },
+      "correcta": "B",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 13,
+      "enunciado": "Según el artículo 31.1 de la Ley 7/2018, de 28 de junio, de igualdad de oportunidades entre mujeres y hombres en Aragón:",
+      "opciones": {
+        "A": "La administración educativa garantizará que, en los libros de texto y en los materiales curriculares y complementarios que se utilicen en los centros educativos de la Comunidad Autónoma de Aragón, se eliminen los prejuicios y estereotipos sexistas, étnicos y culturales, erradicando los modelos en los que aparezca la desigualdad y la violencia contra la mujer.",
+        "B": "La administración educativa procurará que, en los libros de texto y en los materiales curriculares y complementarios que se utilicen en los centros educativos de la Comunidad Autónoma de Aragón, se eliminen los prejuicios y estereotipos sexistas, étnicos y culturales, erradicando los modelos en los que aparezca la desigualdad y la violencia contra la mujer.",
+        "C": "La administración educativa no tiene competencia para revisar que, en los libros de texto y en los materiales curriculares y complementarios que se utilicen en los centros educativos de la Comunidad Autónoma de Aragón, se eliminen los prejuicios y estereotipos sexistas, étnicos y culturales, erradicando los modelos en los que aparezca la desigualdad y la violencia contra la mujer.",
+        "D": "La administración educativa podrá revisar, si así lo considera, que, en los libros de texto y en los materiales curriculares y complementarios que se utilicen en los centros educativos de la Comunidad Autónoma de Aragón, se eliminen los prejuicios y estereotipos sexistas, étnicos y culturales, erradicando los modelos en los que aparezca la desigualdad y la violencia contra la mujer."
+      },
+      "correcta": "A",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 14,
+      "enunciado": "Según el artículo 27.2 de la Ley 5/2019, de 21 de marzo, de derechos y garantías de las personas con discapacidad en Aragón:",
+      "opciones": {
+        "A": "En las ofertas de empleo público se reservará un cupo no inferior al 3% de las vacantes para ser cubiertas entre personas con discapacidad, considerando como tales las definidas en el apartado 2 del artículo 2, de modo que, progresivamente, se alcance el 2% de los efectivos totales en la Administración de la Comunidad Autónoma de Aragón y sus entidades instrumentales.",
+        "B": "En las ofertas de empleo público se reservará un cupo no inferior al 8% de las vacantes para ser cubiertas entre personas con discapacidad, considerando como tales las definidas en el apartado 2 del artículo 2, de modo que, progresivamente, se alcance el 2% de los efectivos totales en la Administración de la Comunidad Autónoma de Aragón y sus entidades instrumentales.",
+        "C": "En las ofertas de empleo público se reservará un cupo superior al 3% de las vacantes para ser cubiertas entre personas con discapacidad, considerando como tales las definidas en el apartado 2 del artículo 2, de modo que, progresivamente, se alcance el 2% de los efectivos totales en la Administración de la Comunidad Autónoma de Aragón y sus entidades instrumentales.",
+        "D": "En las ofertas de empleo público no se reservará un cupo de las vacantes para ser cubiertas entre personas con discapacidad, ya que la Comunidad de Aragón ha alcanzado los objetivos de igualdad de oportunidades y de trato de las personas con discapacidad."
+      },
+      "correcta": "B",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 15,
+      "enunciado": "¿Existe en el ordenamiento jurídico español la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres?",
+      "opciones": {
+        "A": "No, realmente es la Ley 3/2007, de 22 de marzo, es decir, no es una ley orgánica.",
+        "B": "No, es la Ley Orgánica 2/2007, de 23 de octubre, para la igualdad de todas y todos.",
+        "C": "Sí, y es una ley orgánica porque regula el derecho fundamental a la igualdad.",
+        "D": "No, realmente es la Ley Orgánica 33/2007, de 22 de marzo, para la igualdad de mujeres y hombres."
+      },
+      "correcta": "C",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 16,
+      "enunciado": "De conformidad con la Ley 7/2018, de 28 de junio, de igualdad de oportunidades entre mujeres y hombres en Aragón, al objeto de acceder al empleo público en la Administración de la Comunidad Autónoma de Aragón ¿Los temarios para la celebración de pruebas selectivas incluirán materias relativas a la normativa sobre igualdad y violencia contra la mujer, así como formación de género vinculada con la transversalidad y en el caso de existir fase de concurso en el acceso al empleo público, se valorará la formación en materia de género?",
+      "opciones": {
+        "A": "Sólo se incluirá en los temarios, pero no la formación de género vinculada con la transversalidad.",
+        "B": "No hay nada previsto para el caso de existir fase de concurso en el acceso al empleo público.",
+        "C": "Sí.",
+        "D": "No."
+      },
+      "correcta": "C",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 17,
+      "enunciado": "Según el artículo 4.1 de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales:",
+      "opciones": {
+        "A": "Se entenderá por «prevención» las enfermedades, patologías o lesiones sufridas con motivo u ocasión del trabajo.",
+        "B": "Se entenderá por «prevención» la posibilidad de que un trabajador sufra un determinado daño derivado del trabajo. Para calificar un riesgo desde el punto de vista de su gravedad, se valorarán conjuntamente la probabilidad de que se produzca el daño y la severidad del mismo.",
+        "C": "Se entenderá por «prevención» el conjunto de actividades o medidas adoptadas o previstas en todas las fases de actividad de la empresa con el fin de evitar o disminuir los riesgos derivados del trabajo.",
+        "D": "No se define el concepto prevención en la ley."
+      },
+      "correcta": "C",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 18,
+      "enunciado": "Según el artículo 14.1 de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales:",
+      "opciones": {
+        "A": "Los trabajadores tienen la obligación de una protección eficaz en materia de seguridad y salud en el trabajo. La citada obligación supone la existencia de un correlativo derecho del empresario de protección de los trabajadores frente a los riesgos laborales.",
+        "B": "Los trabajadores tienen derecho a una protección eficaz en materia de seguridad y salud en el trabajo. El citado derecho supone la existencia de un correlativo deber del empresario de protección de los trabajadores frente a los riesgos laborales.",
+        "C": "La ley de prevención de riesgos laborales no regula ningún derecho del trabajador.",
+        "D": "Los trabajadores pueden tener derecho a una protección eficaz en materia de seguridad y salud en el trabajo, si así se determina reglamentariamente. El citado derecho puede suponer la existencia de un correlativo deber del empresario de protección de los trabajadores frente a los riesgos laborales."
+      },
+      "correcta": "B",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 19,
+      "enunciado": "Según el artículo 4 de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, se entenderá como \"riesgo laboral\" la posibilidad de que un trabajador sufra un determinado daño derivado del trabajo. ¿Para calificar un riesgo desde el punto de vista de su gravedad, se valorarán conjuntamente la probabilidad de que se produzca el daño y la severidad del mismo?",
+      "opciones": {
+        "A": "Sólo se valorará exclusivamente la severidad del daño producido.",
+        "B": "No.",
+        "C": "Esta ley no contiene definición alguna de \"riesgo laboral\".",
+        "D": "Sí."
+      },
+      "correcta": "D",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 20,
+      "enunciado": "Según el artículo 6 de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales ¿El Gobierno, a través de las correspondientes normas reglamentarias y previa consulta a las organizaciones sindicales y empresariales más representativas, regulará los requisitos mínimos que deben reunir las condiciones de trabajo para la protección de la seguridad y la salud de los trabajadores?:",
+      "opciones": {
+        "A": "Sólo el Gobierno de Aragón.",
+        "B": "No tiene que consultar a las organizaciones sindicales.",
+        "C": "Sí.",
+        "D": "No."
+      },
+      "correcta": "C",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 21,
+      "enunciado": "Según el VIII Convenio colectivo para personal laboral de la administración de la comunidad autónoma de Aragón, \"No cabrá autorizar permutas a aquellas personas trabajadoras cuya edad real sea inferior en .........a la correspondiente para la jubilación forzosa o el personal en proceso de jubilación parcial\":",
+      "opciones": {
+        "A": "Un año.",
+        "B": "Tres años.",
+        "C": "Cinco años.",
+        "D": "Diez años."
+      },
+      "correcta": "A",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 22,
+      "enunciado": "Según el VIII Convenio Colectivo para el personal laboral de la Administración de la Comunidad Autónoma de Aragón, se considera falta muy grave:",
+      "opciones": {
+        "A": "Simular la presencia de otra u otro empleada o empleado fichando o firmando por él o ella con el fin de eludir los controles horarios.",
+        "B": "La no utilización de los equipos de protección individual.",
+        "C": "El hostigamiento moral del superior al inferior jerárquico o entre compañeros de trabajo, con un perjuicio tal que provoquen la anulación de su capacidad profesional o su deterioro psicológico.",
+        "D": "Todas las anteriores, se consideran faltas muy graves."
+      },
+      "correcta": "C",
+      "tema": "Parte común"
+    },
+    {
+      "numero": 23,
+      "enunciado": "La campana extractora:",
+      "opciones": {
+        "A": "Debe estar situada en el centro del local de cocina.",
+        "B": "Se encarga de recoger y eliminar los vapores y gases.",
+        "C": "Consta de ruedas para facilitar su limpieza.",
+        "D": "Todas son correctas."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 24,
+      "enunciado": "¿Cuál de los siguientes procedimientos de conservación de alimentos no es por el calor?",
+      "opciones": {
+        "A": "Esterilización.",
+        "B": "Pasteurización.",
+        "C": "Liofilización.",
+        "D": "Cocción."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 25,
+      "enunciado": "Tendrán la consideración de locales y establecimientos alimentarios:",
+      "opciones": {
+        "A": "Factorías, lonjas y mercados.",
+        "B": "Escaparates, vitrinas y silos.",
+        "C": "Garajes y trasteros.",
+        "D": "Las respuestas a) y b) son correctas."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 26,
+      "enunciado": "De los siguientes procesos de conservación de alimentos ¿Cuáles se consideran autorizados?",
+      "opciones": {
+        "A": "Salazón, ahumado.",
+        "B": "Encurtido, escabechado.",
+        "C": "Deshidratación, desecación.",
+        "D": "Todas son correctas."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 27,
+      "enunciado": "¿Qué es el clostridium?",
+      "opciones": {
+        "A": "Una bacteria anaerobia.",
+        "B": "El también llamado gorgojo.",
+        "C": "Un virus estomacal.",
+        "D": "Un isotopo alimentario."
+      },
+      "correcta": "A",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 28,
+      "enunciado": "¿Cuáles de los siguientes que se citan son tipos de cuchillos?",
+      "opciones": {
+        "A": "Golpe, medio golpe, cuarto de golpe.",
+        "B": "Cebollero, mandolina, puntilla.",
+        "C": "Cebollero, golpe, medio golpe.",
+        "D": "Ninguna es correcta."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 29,
+      "enunciado": "En el almacén se ha producido una rotura de stock ¿Esto qué significa?",
+      "opciones": {
+        "A": "Que hay un exceso de productos.",
+        "B": "Que nos hemos quedado sin algún producto.",
+        "C": "Que hemos conseguido una buena oferta.",
+        "D": "Que el pedido está en camino."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 30,
+      "enunciado": "¿Cuál de las siguientes no es una técnica de conservación por la reducción del contenido de agua de los alimentos?",
+      "opciones": {
+        "A": "Desecación.",
+        "B": "Ahumado.",
+        "C": "Liofilización.",
+        "D": "Deshidratación."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 31,
+      "enunciado": "¿Cómo se denomina el documento interno que utiliza cada departamento para la retirada de géneros del almacén?",
+      "opciones": {
+        "A": "Albarán.",
+        "B": "Registro de entrada.",
+        "C": "Vale de salida.",
+        "D": "Ficha de compra."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 32,
+      "enunciado": "¿A qué término culinario hace referencia la siguiente definición: \"distribuir una masa más o menos cremosa formando piezas o figuras mediante el uso de una manga pastelera\"?",
+      "opciones": {
+        "A": "Encolar.",
+        "B": "Lustrar.",
+        "C": "Estufar.",
+        "D": "Escudillar."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 33,
+      "enunciado": "¿Cuáles son las fases del proceso de recepción de mercancías?",
+      "opciones": {
+        "A": "La recepción propiamente dicha, la inspección y el almacenamiento.",
+        "B": "La inspección, el control y el almacenamiento.",
+        "C": "La recepción propiamente dicha, la inspección, control, distribución y almacenamiento.",
+        "D": "El control, la distribución y el almacenamiento."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 34,
+      "enunciado": "Respecto a la congelación de platos elaborados, señale la afirmación correcta:",
+      "opciones": {
+        "A": "En la cocción se alcanzarán 50ºC en el centro del producto.",
+        "B": "Cinco horas después cuando esté ya frío se procederá a su congelación.",
+        "C": "Después del abatimiento se conservarán en frío positivo.",
+        "D": "Se conservarán en frío negativo hasta su regeneración."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 35,
+      "enunciado": "¿Con qué otro nombre se conoce a la \"chaira\"?",
+      "opciones": {
+        "A": "Chino.",
+        "B": "Eslabón.",
+        "C": "Rodillo.",
+        "D": "Sartén."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 36,
+      "enunciado": "El garbure es un plato tradicional de Francia. ¿Cuál de los siguientes ingredientes es esencial en la receta tradicional de garbure, y qué técnica culinaria se utiliza para su elaboración?",
+      "opciones": {
+        "A": "Pechuga de pato, cebolla, zanahorias, almejas y caldo de ave; se cocina todo a fuego lento para lograr una textura espesa y homogénea.",
+        "B": "Lomo de cerdo, almejas, tomate y vino blanco; se cuece a fuego alto para obtener un sabor concentrado y líquido.",
+        "C": "Legumbre, tocino, repollo, patatas y caldo de ave; se cocina a fuego lento durante varias horas para obtener una textura densa y reconfortante.",
+        "D": "Legumbre, cordero, puerro, cebolla y caldo de ave; se hierve a fuego rápido para obtener un caldo claro y ligero."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 37,
+      "enunciado": "¿Cuál de las siguientes vitaminas es liposoluble?",
+      "opciones": {
+        "A": "Ácido Fólico.",
+        "B": "Vitamina C.",
+        "C": "Tocoferol.",
+        "D": "Biotina."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 38,
+      "enunciado": "¿Qué es la disgeusia?",
+      "opciones": {
+        "A": "Trastorno que provoca una alteración o distorsión en la percepción de los sabores.",
+        "B": "Dificultad que experimenta una persona a la hora de deglutir alimentos.",
+        "C": "Pérdida total de la capacidad para percibir los sabores.",
+        "D": "Pérdida de la capacidad de masticación."
+      },
+      "correcta": "A",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 39,
+      "enunciado": "¿Cuál de los siguientes glúcidos tiene función estructural?",
+      "opciones": {
+        "A": "Almidón.",
+        "B": "Glucógeno.",
+        "C": "Sacarosa.",
+        "D": "Celulosa."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 40,
+      "enunciado": "¿Cómo se denominan las reacciones que degradan los nutrientes para obtener otras moléculas más simples?",
+      "opciones": {
+        "A": "Catabolismo.",
+        "B": "Anabolismo.",
+        "C": "a) y b) son correctas.",
+        "D": "Glicólisis."
+      },
+      "correcta": "A",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 41,
+      "enunciado": "¿Cómo deben cocinarse las hortalizas y verduras para respetar al máximo sus valores nutritivos? Indica la respuesta incorrecta.",
+      "opciones": {
+        "A": "Cocinarlas con mucha agua y bicarbonato.",
+        "B": "Con poca agua, ya que las verduras tienen un alto contenido de agua.",
+        "C": "El tiempo de cocción deberá ser el suficiente para que estén blandas.",
+        "D": "Los tiempos largos de cocción destruyen las vitaminas y cambian el color y el sabor."
+      },
+      "correcta": "A",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 42,
+      "enunciado": "Dentro del grupo al que pertenece cada alimento, los nutrientes que incorpora al organismo... ¿Qué función cumplirían las verduras y hortalizas?",
+      "opciones": {
+        "A": "Plástica",
+        "B": "Energética y plástica",
+        "C": "Reguladora",
+        "D": "Energética"
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 43,
+      "enunciado": "¿A qué temperatura se deben mantener las patatas durante su almacenaje y trasporte?",
+      "opciones": {
+        "A": "Superior a 10ºC e inferior a 40ºC",
+        "B": "Superior a 2ºC e inferior a 20ºC",
+        "C": "Superior a 5ºC e inferior a 20ºC",
+        "D": "Superior a 5ºC e inferior a 35ºC"
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 44,
+      "enunciado": "Las chufas son:",
+      "opciones": {
+        "A": "Una fruta.",
+        "B": "Un tubérculo.",
+        "C": "a) y b) son correctas.",
+        "D": "Ninguna es correcta."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 45,
+      "enunciado": "El maíz dulce es:",
+      "opciones": {
+        "A": "Tallo tierno.",
+        "B": "Bulbo.",
+        "C": "Col.",
+        "D": "Fruto."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 46,
+      "enunciado": "¿Cuál es la definición de patatas risoladas?",
+      "opciones": {
+        "A": "Las patatas risoladas se cortan en forma de bola y el tamaño aproximado es el de un huevo de gallina.",
+        "B": "Las patatas risoladas es un puré que se realiza con la pulpa de la patata y se le añade yemas crudas y mantequilla.",
+        "C": "Las patatas risoladas deben cortarse en lonchas y su grosor dependerá de la superficie, de modo que cuanto mayor sea su superficie, mayor será su grosor.",
+        "D": "Las patatas risoladas pueden cortarse en forma de aceituna o de bola pequeña."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 47,
+      "enunciado": "Los espárragos blancos servidos en caliente con las puntas napadas con una salsa, compuesta por huevos duros cocidos picados al que se le añaden mantequilla clarificada, perejil picado sal y nuez moscada, pudiendo llevar también cebolleta fresca, se denominan:",
+      "opciones": {
+        "A": "Espárragos benedictine.",
+        "B": "Espárragos a la flamenca.",
+        "C": "Espárragos a la Normanda",
+        "D": "Ninguna es correcta."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 48,
+      "enunciado": "¿Cuál de las siguientes variedades no es de la familia de las lechugas?",
+      "opciones": {
+        "A": "De Cortés.",
+        "B": "De lodosa.",
+        "C": "Radicchio.",
+        "D": "Batavia rizada."
+      },
+      "correcta": "A",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 49,
+      "enunciado": "La forma correcta de descamar un pescado:",
+      "opciones": {
+        "A": "Someterlo al contraste de agua hirviendo y agua helada.",
+        "B": "Con un escamador raspando de cola a cabeza.",
+        "C": "Con un escamador raspando de cabeza a cola.",
+        "D": "Todas las respuestas son incorrectas."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 50,
+      "enunciado": "Un indicador de que el pescado está fresco:",
+      "opciones": {
+        "A": "Agallas sanguinolentas y ojos transparentes.",
+        "B": "Agallas viscosas, ojos hundidos y opacos.",
+        "C": "Las escamas se desprenden con facilidad.",
+        "D": "Ninguna de las respuestas en correcta."
+      },
+      "correcta": "ANULADA",
+      "anulada": true,
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 51,
+      "enunciado": "Nutrientes del pescado azul:",
+      "opciones": {
+        "A": "Grasa, proteínas, yodo y vitaminas A y C.",
+        "B": "Alto contenido en fibra y bajo en grasa.",
+        "C": "Glucosa de alta calidad y ausencia total de grasa.",
+        "D": "Ninguna es correcta."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 52,
+      "enunciado": "La Clonorchiasis o Clonorquiasis es:",
+      "opciones": {
+        "A": "Intoxicación por altas cantidades de cloro presentes en algunos pescados.",
+        "B": "Carencia de vitamina del Grupo B.",
+        "C": "Infección hepática parasitaria al comer pescados de río poco cocinados.",
+        "D": "Intoxicación por el consumo de algas sin cocinar."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 53,
+      "enunciado": "Según su valor nutritivo las carnes blancas pertenecen a animales jóvenes y dentro de ellas se encuentran:",
+      "opciones": {
+        "A": "La ternera blanca.",
+        "B": "El cordero pascual.",
+        "C": "El carnero.",
+        "D": "Todas las anteriores son correctas."
+      },
+      "correcta": "A",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 54,
+      "enunciado": "Se denomina buey:",
+      "opciones": {
+        "A": "Bovino adulto hembra, normalmente con 36 meses de edad.",
+        "B": "Animal con un año de vida, cuya carne adquiere un color rojo suave.",
+        "C": "Aquel animal con dos o tres años de vida.",
+        "D": "Al macho bovino adulto castrado."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 55,
+      "enunciado": "¿Para qué se utilizan las carnes de segunda?",
+      "opciones": {
+        "A": "Para asados o emparrillados.",
+        "B": "Para plancha.",
+        "C": "Para guisados, ragouts y estofados.",
+        "D": "Ninguna de las respuestas anteriores es correcta."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 56,
+      "enunciado": "No son embutidos de vísceras:",
+      "opciones": {
+        "A": "Las morcillas.",
+        "B": "Las sabadeñas.",
+        "C": "Longanizas gallegas.",
+        "D": "Todas ellas son embutidos de vísceras."
+      },
+      "correcta": "A",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 57,
+      "enunciado": "¿Qué es una roulada?",
+      "opciones": {
+        "A": "Pasta fina de carne de cerdo u otras especies, con trozos de magro.",
+        "B": "Pasta fina de carne de cerdo u otras especies, con trozos de tocino.",
+        "C": "Son productos elaborados con trozos de piel, orejas, tocino de papada.",
+        "D": "Es el pernil o brazuelo del cerdo deshuesado."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 58,
+      "enunciado": "¿A qué denominamos mortadela?",
+      "opciones": {
+        "A": "Es el pernil o brazuelo del cerdo deshuesado, descortezado o no, bien sazonado, nitrificado y cocido, moldeado y recubierto de envolturas autorizadas o enlatado.",
+        "B": "Es un embutido crudo, blando y encarnado elaborado con carne de cerdo o de cerdo y vacuno, tocino y condimentos, sometido al adobo, amasado y maduración antes de llenado en tripa y posterior desecación.",
+        "C": "Es un fiambre compuesto de carne de cerdo, sola o mezclada con la de vacuno, finamente picada y majada, limpia de grasa y aponeurosis, adicionada de tocino y embutida en vejiga, tripa gruesa o cualquier otro envolvente autorizado, ahumada y cocida posteriormente a 90 grados.",
+        "D": "Es un embutido blanco elaborado con carne de cerdo o de cerdo y vacuno, picada en trozos finos y gruesos, introducida en tripa cular o semicular de cerdo o vacuno o artificial, templado a la estufa a no más de 20 grados centígrados y cocido en agua caliente, sin llegar a la ebullición, seguido de oreo y secado."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 59,
+      "enunciado": "Se denomina chireta a:",
+      "opciones": {
+        "A": "Producto cocido cuyo principal ingrediente es la grasa de cerdo, aunque también puede ser oveja o vaca mezclada opcionalmente con menudencias.",
+        "B": "Mezcla de carnes picadas o troceadas de cerdo y vacuno, tocino y arroz adicionadas con sal, pimentón amasada y embutida en tripas naturales o envolturas artificiales que han sufrido un corto proceso de maduración-desecación con o sin ahumado, de calibre máximo de 25 milímetros en producto acabado, que se caracteriza por su coloración roja y por su olor y sabor característicos.",
+        "C": "Producto en cuya preparación se utiliza el corazón de cordero y pulmón del cerdo, así como, magro y manteca también del cerdo, todo ello cocido y picado, a continuación, se amasa con ajo, perejil, arroz, pimienta, canela y pimentón dulce, embutiéndose en tripa de cordero, se cose y se realiza una cocción.",
+        "D": "Pasta fina de carne de cerdo u otras especies, con trozos de magro."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 60,
+      "enunciado": "¿Qué técnica se emplea para garantizar una conservación más prolongada de un fondo sin congelación?",
+      "opciones": {
+        "A": "Pasteurización y almacenamiento en frío positivo.",
+        "B": "Uso de salmuera y deshidratación parcial.",
+        "C": "Envasado al vacío y cocción a baja temperatura.",
+        "D": "Esterilización en autoclave y envasado hermético."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 61,
+      "enunciado": "¿Qué tipo de salsa derivada se obtiene al añadir vino blanco, chalotas, reducción y mantequilla a una velouté de pescado?",
+      "opciones": {
+        "A": "Salsa Nantua.",
+        "B": "Salsa Normanda.",
+        "C": "Salsa Bercy.",
+        "D": "Salsa Aurora."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 62,
+      "enunciado": "Al preparar un consomé, un cocinero utiliza claras de huevo batidas para clarificar el fondo. Sin embargo, durante la cocción, el consomé presenta una textura arenosa y no se clarifica correctamente. ¿Cuál es la causa más probable de este error?",
+      "opciones": {
+        "A": "El fondo no fue suficientemente desgrasado antes de clarificarlo.",
+        "B": "Las claras de huevo se añadieron frías y no se batieron correctamente.",
+        "C": "La cocción del consomé fue demasiado rápida, rompiendo la coagulación de las claras.",
+        "D": "Se utilizó un fondo de pescado en lugar de uno de carne, que no es adecuado para clarificar."
+      },
+      "correcta": "A",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 63,
+      "enunciado": "Un cocinero está preparando una salsa velouté a partir de un fondo blanco de ave. Después de añadir el roux y reducir la salsa, se da cuenta de que la salsa tiene una textura excesivamente pegajosa y un sabor ligeramente amargo. ¿Qué es lo más probable que haya causado este problema?",
+      "opciones": {
+        "A": "El roux se coció demasiado tiempo, lo que provocó la caramelización de los azúcares y un sabor amargo.",
+        "B": "El fondo de ave fue reducido demasiado, concentrando excesivamente los sabores de los huesos y generando un sabor amargo.",
+        "C": "La salsa fue cocinada a fuego muy bajo, lo que resultó en una emulsión inestable que causó la textura pegajosa.",
+        "D": "El roux se añadió a la salsa demasiado rápido, lo que no permitió que se hidratara adecuadamente y causó una textura pegajosa."
+      },
+      "correcta": "A",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 64,
+      "enunciado": "La salsa soubise se caracteriza principalmente por:",
+      "opciones": {
+        "A": "Ser una mezcla de arroz y cebolla, generalmente cocida en caldo y luego mezclada con salsa bechamel.",
+        "B": "Ser una guarnición a base de cebolla caramelizada con una salsa de tomate reducida.",
+        "C": "Estar hecha principalmente de puerros y apio, cocidos con una base de salsa bechamel y luego gratinada.",
+        "D": "Ser una salsa espesa con cebolla y mantequilla."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 65,
+      "enunciado": "¿Cuál es la función principal del aceite en una marinada compuesta?",
+      "opciones": {
+        "A": "Desnaturalizar las proteínas de la carne para ablandarla.",
+        "B": "Aportar acidez y ayudar a conservar el alimento.",
+        "C": "Actuar como vehículo para disolver y fijar los aromas de hierbas y especias.",
+        "D": "Estimular la fermentación natural del alimento marinado."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 66,
+      "enunciado": "Dependiendo de su parte comestible las hortalizas se pueden clasificar en:",
+      "opciones": {
+        "A": "Bulbos, raíces, inflorescencia y coles.",
+        "B": "De hojas y Frutos.",
+        "C": "Tubérculos y tallos.",
+        "D": "Todas son correctas."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 67,
+      "enunciado": "¿Cómo se llama la crema elaborada con judías rojas?",
+      "opciones": {
+        "A": "Bretona.",
+        "B": "Contí.",
+        "C": "Crécy.",
+        "D": "Condé."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 68,
+      "enunciado": "¿Cuál de las siguientes hortalizas es clasificada como crucífera?",
+      "opciones": {
+        "A": "Zanahoria.",
+        "B": "Pimiento.",
+        "C": "Brócoli.",
+        "D": "Espinaca."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 69,
+      "enunciado": "¿Qué propiedad nutritiva se asocia principalmente con los vegetales de hoja verde?",
+      "opciones": {
+        "A": "Alto contenido en carbohidratos.",
+        "B": "Rico en fibra y vitaminas.",
+        "C": "Alto contenido en grasas.",
+        "D": "Bajo contenido en agua."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 70,
+      "enunciado": "El arroz basmati se caracteriza por:",
+      "opciones": {
+        "A": "Ser un arroz aromático.",
+        "B": "No es un arroz, aunque es muy similar.",
+        "C": "Es típico de la India.",
+        "D": "a) y c) son correctas."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 71,
+      "enunciado": "El arroz milanesa tradicional tiene entre sus ingredientes:",
+      "opciones": {
+        "A": "Arroz, mantequilla, tuétano y queso rallado.",
+        "B": "Arroz, huevo frito, salsa de tomate y plátano frito.",
+        "C": "Arroz, aceite de sésamo, queso brie y champiñón.",
+        "D": "Se llama así a la guarnición de arroz del escalope milanesa."
+      },
+      "correcta": "A",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 72,
+      "enunciado": "Las gachas de harina, en Aragón, se conocen como:",
+      "opciones": {
+        "A": "Gachas del Bajo Aragón.",
+        "B": "Farinetas.",
+        "C": "Papillas del Maestrazgo.",
+        "D": "Todas son correctas."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 73,
+      "enunciado": "La harina nixtamalizada.",
+      "opciones": {
+        "A": "Es de maíz blanco obtenida tras su cocción en agua adicionada de cal o de cenizas.",
+        "B": "Es la materia prima que se emplea en la elaboración de hayacas.",
+        "C": "Es típica de Iberoamérica.",
+        "D": "Todas son correctas."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 74,
+      "enunciado": "Si nos referimos a los cereales, podemos decir de ellos que:",
+      "opciones": {
+        "A": "Son plantas gramíneas que producen frutos farináceos.",
+        "B": "Su nombre procede de Ceres, diosa de las mieses.",
+        "C": "Su consumo está contraindicado en la población albina.",
+        "D": "a) y b) son correctas."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 75,
+      "enunciado": "¿Cuál de los siguientes arroces que se citan a continuación, no es en realidad arroz?",
+      "opciones": {
+        "A": "Arroz vaporizado.",
+        "B": "Arroz basmati.",
+        "C": "Arroz salvaje.",
+        "D": "Arroz arborio."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 76,
+      "enunciado": "Los granos de arroz que adquieren a causa del proceso de elaboración (sancochado o parboiled) un color que puede variar del pardo al negro, se denominan:",
+      "opciones": {
+        "A": "Granos picados.",
+        "B": "Granos averiados.",
+        "C": "Granos yesosos.",
+        "D": "Granos no gelatinizados."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 77,
+      "enunciado": "Señala la afirmación correcta:",
+      "opciones": {
+        "A": "La pasta fresca necesita más tiempo de cocción que la seca.",
+        "B": "El tiempo de cocción de las pastas secas oscila entre 20 y 40 minutos.",
+        "C": "El tiempo de cocción de las pastas secas oscila entre 25 y 35 minutos.",
+        "D": "En las pastas elaboradas con huevos que no sean de gallina se deberá hacer constar la naturaleza del huevo empleado."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 78,
+      "enunciado": "¿Cuál de estas afirmaciones para el cocinado de pasta es correcto?",
+      "opciones": {
+        "A": "Las pastas hay que cocerlas en abundante agua.",
+        "B": "Durante la cocción hay que remover de vez en cuando.",
+        "C": "Si se quiere conservar la pasta en cámara después de estar ya cocida hay que añadir un chorrito de aceite.",
+        "D": "Todas las respuestas anteriores son correctas."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 79,
+      "enunciado": "Las pastas aportan un gran contenido en:",
+      "opciones": {
+        "A": "Lisina.",
+        "B": "Hidratos de carbono.",
+        "C": "Rica en grasa.",
+        "D": "Todas las respuestas anteriores son correctas."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 80,
+      "enunciado": "¿Qué son las chalazas del huevo?",
+      "opciones": {
+        "A": "Son dos filamentos blancos que sostienen la yema del huevo en el centro de la clara.",
+        "B": "Son dos formaciones similares a cordones de un color transparente-blanquecino, que permiten el intercambio gaseoso entre el interior y el exterior.",
+        "C": "Son dos envolturas que en conjunto forman el corion, una está adherida al cascarón y la otra está en contacto con la clara.",
+        "D": "Ninguna es correcta."
+      },
+      "correcta": "A",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 81,
+      "enunciado": "Dentro de los huevos cocinados con cáscara, ¿Cuáles llevan menos tiempo de cocción?",
+      "opciones": {
+        "A": "Los huevos mollets.",
+        "B": "Los huevos duros.",
+        "C": "Los huevos pasados por agua.",
+        "D": "Los huevos pochés."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 82,
+      "enunciado": "Es una receta elaborada con base de huevos escalfados:",
+      "opciones": {
+        "A": "Huevos benedictinos.",
+        "B": "Huevos a la Toupinel.",
+        "C": "Sopa castellana.",
+        "D": "La a) y b) son correctas."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 83,
+      "enunciado": "¿Según sus componentes, qué tipos de ovoproductos hay? Señala la respuesta incorrecta:",
+      "opciones": {
+        "A": "Primarios: Huevo entero, yema, clara y mezclas diversas.",
+        "B": "Líquidos: pasteurizados convencionalmente y refrigerados.",
+        "C": "Secos: concentrados o deshidratados.",
+        "D": "Compuestos: incorporan otros ingredientes distintos, pero los procedentes del huevo han de suponer un 50% como mínimo."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 84,
+      "enunciado": "Respecto a las propiedades térmicas de la yema de huevo, ¿cuál de las siguientes afirmaciones sobre su comportamiento en cocina es la más precisa?",
+      "opciones": {
+        "A": "La yema coagula entre 65ºC y 70ºC, pero si se excede esta temperatura, la emulsión que forma se separa, perdiendo su capacidad estabilizadora.",
+        "B": "La yema de huevo no coagula a temperaturas inferiores a los 80ºC por lo que se utiliza principalmente en preparaciones a fuego fuerte como el soufflé.",
+        "C": "La yema es capaz de estabilizar emulsiones a temperaturas de hasta 90ºC sin riesgo de separación, lo que la convierte en un ingrediente esencial para salsas a base de mantequilla clarificada.",
+        "D": "La yema de huevo comienza a coagular a temperaturas superiores a los 75ºC, y su comportamiento es completamente opuesto al de la clara en términos de textura y firmeza."
+      },
+      "correcta": "A",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 85,
+      "enunciado": "En relación con los beneficios nutricionales de los huevos, ¿cuál de las siguientes afirmaciones sobre su contenido en vitaminas y minerales es más precisa?",
+      "opciones": {
+        "A": "Los huevos son una excelente fuente de betacarotenos en la yema, lo que ayuda a la salud ocular y la función inmunológica.",
+        "B": "Los huevos contienen vitamina D en cantidades significativas, lo que los convierte en un alimento útil para prevenir la deficiencia de esta vitamina, especialmente en personas con poca exposición al sol.",
+        "C": "La yema de huevo es rica en hierro, pero este hierro tiene una biodisponibilidad limitada para el cuerpo humano debido a la presencia de compuestos que dificultan su absorción.",
+        "D": "Los huevos contienen una cantidad considerable de magnesio, un mineral esencial para la función muscular y nerviosa, pero su contenido es comparable al de alimentos como las nueces o el aguacate."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 86,
+      "enunciado": "Respecto al uso de ramequines en la elaboración de platos con huevos moldeados, ¿cuál de las siguientes afirmaciones es la correcta?",
+      "opciones": {
+        "A": "Los ramequines son ideales para preparar huevos al plato, donde se cocinan los huevos directamente en el molde, sin necesidad de una capa adicional de grasa para evitar que se adhieran.",
+        "B": "Los ramequines deben ser utilizados exclusivamente para huevos cocidos, ya que su diseño facilita la distribución uniforme del calor sin riesgo de que se sobrecocinen.",
+        "C": "En la preparación de huevos en cocotte, los ramequines son perfectos para cocer los huevos al baño maría, garantizando una textura suave y cremosa sin que la yema se coagule demasiado.",
+        "D": "Los ramequines se emplean principalmente en la cocción de huevos escalfados, pues su pequeño tamaño permite una cocción rápida a alta temperatura, asegurando que la clara no se deshaga."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 87,
+      "enunciado": "¿Cuál de las siguientes afirmaciones sobre el huevo líquido pasteurizado es incorrecta?",
+      "opciones": {
+        "A": "El huevo líquido pasteurizado se utiliza principalmente en la industria de la hostelería debido a su comodidad y seguridad alimentaria en la preparación de platos con huevo crudo.",
+        "B": "El huevo líquido pasteurizado tiene una conservación prolongada sin necesidad de aditivos, pero su sabor puede ser ligeramente diferente al del huevo fresco debido al proceso de pasteurización.",
+        "C": "El huevo líquido pasteurizado mantiene sus propiedades nutricionales intactas durante el proceso de pasteurización, siendo una opción más saludable que el huevo fresco.",
+        "D": "El huevo líquido pasteurizado no es el más adecuado para preparaciones en las que se requiera una gran capacidad de montaje, ya que su capacidad para montar es considerablemente inferior a la del huevo fresco."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 88,
+      "enunciado": "La salsa holandesa se compone de:",
+      "opciones": {
+        "A": "Yemas de huevo, vinagre de estragón, mantequilla clarificada, sal y pimienta.",
+        "B": "Yemas de huevo, mantequilla clarificada, sal y zumo de limón.",
+        "C": "Aceite de oliva, yemas de huevo, zumo de limón y sal.",
+        "D": "Ninguna de las respuestas anteriores es correcta."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 89,
+      "enunciado": "Ensalada compuesta de bacalao desalado y cortado en tiras, tomate, cebolla y aceitunas verdes y negras. Sazonar con aceite, vinagre y sal. Se denomina:",
+      "opciones": {
+        "A": "Escalivada.",
+        "B": "Ensalada Valenciana.",
+        "C": "Ensalada San Isidro.",
+        "D": "Exqueixada."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 90,
+      "enunciado": "La base de la crema Cardinal es:",
+      "opciones": {
+        "A": "Una salsa bearnesa.",
+        "B": "Una salsa veloute.",
+        "C": "Una salsa de tomate.",
+        "D": "Una salsa bechamel."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 91,
+      "enunciado": "Los bisquets son las cremas de crustáceos de todo tipo, que como elemento principal de ligazón emplea:",
+      "opciones": {
+        "A": "Harina.",
+        "B": "Un roux.",
+        "C": "Arroz",
+        "D": "Patata."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 92,
+      "enunciado": "¿Qué es un capón?",
+      "opciones": {
+        "A": "Pato cebado para el engorde de 5 kilos o más.",
+        "B": "Capa de tocino que recubre un ave para su asado.",
+        "C": "Pollo de hasta 500 gramos.",
+        "D": "Pollo castrado cuyo peso sobrepasa los 3 kilos."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 93,
+      "enunciado": "Una galantina es:",
+      "opciones": {
+        "A": "Preparado de aves tiernas deshuesadas y servidas en frío.",
+        "B": "Colador de malla fina para clarificar todo tipo de caldos.",
+        "C": "Postre moldeado compuesto de crema de leche y gelatina.",
+        "D": "Ninguna es correcta."
+      },
+      "correcta": "A",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 94,
+      "enunciado": "¿Qué sustancias son responsables del proceso de maduración de la carne?",
+      "opciones": {
+        "A": "Concentración de las vitaminas en la grasa.",
+        "B": "Ácido sarcoláctico y paraláctico.",
+        "C": "Acción del glucógeno y la albúmina.",
+        "D": "Ninguna es correcta."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 95,
+      "enunciado": "El morcillo es ideal para:",
+      "opciones": {
+        "A": "Filetes para la plancha.",
+        "B": "Pieza idónea para asar.",
+        "C": "Estofados y caldos.",
+        "D": "Ninguna es correcta."
+      },
+      "correcta": "C",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 96,
+      "enunciado": "¿Qué es el chateaubriand?",
+      "opciones": {
+        "A": "Muslos y pechugas de pato confitadas en manteca.",
+        "B": "Escalopes de salmón marinado.",
+        "C": "Manera de estofar una carne a fuego muy lento.",
+        "D": "Parte alta o cabeza del solomillo."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 97,
+      "enunciado": "Un pollo tomatero es:",
+      "opciones": {
+        "A": "Pollo grande deshuesado asado a la parrilla y acompañado de salsa de tomate.",
+        "B": "Pollo mortificado con un intenso color rojizo.",
+        "C": "Pollo alimentado con hortalizas especialmente tomates y pimientos rojos ricos en carotenos.",
+        "D": "Pollo pequeño."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 98,
+      "enunciado": "¿Cómo se llama el postre esponjoso que se elabora con una masa fermentada y después de hornearlo se emborracha con almíbar y se pinta con mermelada?",
+      "opciones": {
+        "A": "Bayonesa.",
+        "B": "Dacquoise.",
+        "C": "Mojicón.",
+        "D": "Savarín."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 99,
+      "enunciado": "¿Cómo se denomina la máquina que consta de unas cubetas donde se echa el preparado y se congela; después se somete a la acción de unas cuchillas y una inyección de aire a presión que emulsiona el preparado?",
+      "opciones": {
+        "A": "Mantecadora.",
+        "B": "Paco Jet.",
+        "C": "Sorbetera.",
+        "D": "Horchatera."
+      },
+      "correcta": "B",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 100,
+      "enunciado": "¿Cuál de las siguientes opciones no se elabora con una masa de levadura?",
+      "opciones": {
+        "A": "Bamba.",
+        "B": "Roscón de reyes.",
+        "C": "Medias noches.",
+        "D": "Petit-choux."
+      },
+      "correcta": "D",
+      "tema": "Parte específica"
+    },
+    {
+      "numero": 101,
+      "enunciado": "Según el artículo 78.1 de la Ley 5/2021, de 29 de junio, de organización y régimen jurídico del sector público autonómico de Aragón:",
+      "opciones": {
+        "A": "Los departamentos se estructurarán en servicios y secciones.",
+        "B": "Los departamentos se estructurarán conforme lo establezca el gobierno en cada momento.",
+        "C": "Los departamentos se estructurarán por provincias.",
+        "D": "Los departamentos se estructurarán en secretarías generales técnicas, direcciones generales y servicios, dependientes de la persona titular del departamento. Las secretarías generales técnicas tendrán nivel orgánico de dirección general."
+      },
+      "correcta": "D",
+      "tema": "Parte común",
+      "reserva": true
+    },
+    {
+      "numero": 102,
+      "enunciado": "De conformidad con el artículo 76 de la Ley 5/2021, de 29 de junio, de Organización y Régimen Jurídico del Sector Público Autonómico de Aragón ¿Quién aprobará las directrices a las que deberán ajustarse los gastos de personal de la Administración de la Comunidad Autónoma y de su sector público institucional?",
+      "opciones": {
+        "A": "El Consejero de Hacienda y Administración Pública.",
+        "B": "Nadie.",
+        "C": "Las Cortes de Aragón.",
+        "D": "El Gobierno de Aragón."
+      },
+      "correcta": "D",
+      "tema": "Parte común",
+      "reserva": true
+    },
+    {
+      "numero": 103,
+      "enunciado": "La harina de patata tendrá una humedad máxima del:",
+      "opciones": {
+        "A": "40%.",
+        "B": "20%.",
+        "C": "15%.",
+        "D": "7%."
+      },
+      "correcta": "D",
+      "tema": "Parte específica",
+      "reserva": true
+    },
+    {
+      "numero": 104,
+      "enunciado": "¿Cómo se denomina la representación sistemática de la secuencia de fases llevadas a cabo en la producción o elaboración de alimentos?",
+      "opciones": {
+        "A": "Trazabilidad.",
+        "B": "Límite crítico.",
+        "C": "Diagrama de flujo.",
+        "D": "Plan HACCP."
+      },
+      "correcta": "C",
+      "tema": "Parte específica",
+      "reserva": true
+    },
+    {
+      "numero": 105,
+      "enunciado": "Las verduras se caracterizan por:",
+      "opciones": {
+        "A": "Su diminuto tamaño.",
+        "B": "Está constituida su parte comestible por sus órganos verdes.",
+        "C": "Su alto contenido calórico.",
+        "D": "Ninguna de las respuestas anteriores es correcta."
+      },
+      "correcta": "B",
+      "tema": "Parte específica",
+      "reserva": true
+    },
+    {
+      "numero": 106,
+      "enunciado": "La denominación \"empedrado\" sólo se utiliza para:",
+      "opciones": {
+        "A": "Garbanzos cocidos con arroz.",
+        "B": "Frijoles cocidos con arroz redondo.",
+        "C": "Lentejas cocidas con arroz.",
+        "D": "Todas las respuestas son válidas."
+      },
+      "correcta": "D",
+      "tema": "Parte específica",
+      "reserva": true
+    },
+    {
+      "numero": 107,
+      "enunciado": "¿Cuál de los siguientes no es una variedad de arroz?:",
+      "opciones": {
+        "A": "Senia.",
+        "B": "Bahía.",
+        "C": "Carnaroli.",
+        "D": "Montana."
+      },
+      "correcta": "D",
+      "tema": "Parte específica",
+      "reserva": true
+    },
+    {
+      "numero": 108,
+      "enunciado": "Cuál de los siguientes no contiene gluten:",
+      "opciones": {
+        "A": "Centeno.",
+        "B": "Cebada.",
+        "C": "Espelta.",
+        "D": "Mijo."
+      },
+      "correcta": "D",
+      "tema": "Parte específica",
+      "reserva": true
+    },
+    {
+      "numero": 109,
+      "enunciado": "¿Cuál no es una variedad de judía seca?",
+      "opciones": {
+        "A": "Adzuki o Azuki.",
+        "B": "Garrofón o garrofó.",
+        "C": "Pochas.",
+        "D": "Todas son variedades de judías."
+      },
+      "correcta": "D",
+      "tema": "Parte específica",
+      "reserva": true
+    },
+    {
+      "numero": 110,
+      "enunciado": "Cuando nos referimos a un timbre en cocina, nos referimos a:",
+      "opciones": {
+        "A": "El timbre de la puerta de entrada de proveedores de alimentación.",
+        "B": "La manguera de agua del horno de vapor.",
+        "C": "Un interruptor que acciona el sistema anti-incendios de la campana extractora.",
+        "D": "Una mesa de trabajo con cajones o puertas refrigeradas en su parte inferior."
+      },
+      "correcta": "D",
+      "tema": "Parte específica",
+      "reserva": true
+    }
+  ]
+}

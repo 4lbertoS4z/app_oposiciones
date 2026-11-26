@@ -1,0 +1,1358 @@
+{
+  "nombre": "Oficial 1ª Cocinero Gobierno de Aragón (convocatoria 2024)",
+  "anio": 2024,
+  "fecha_prueba": "2026-04-18",
+  "plantilla_definitiva": "Acuerdo del Tribunal de 4/05/2026 (pregunta 81 anulada)",
+  "preguntas": [
+    {
+      "numero": 1,
+      "enunciado": "De las siguientes afirmaciones, señale la correcta:",
+      "opciones": {
+        "A": "Todas las bacterias son patógenas, por eso hay que lavarse muy bien las manos antes de manipular alimentos.",
+        "B": "Las bacterias alterantes son útiles en la industria alimentaria ya que originan aromas y sabores en determinados alimentos.",
+        "C": "Hay un tipo de bacterias que son perjudiciales para los alimentos, los estropean y hacen que no los podamos consumir.",
+        "D": "Todas son correctas."
+      },
+      "correcta": "C",
+      "tema": "Cocina y alimentación",
+      "bloquear_orden": true
+    },
+    {
+      "numero": 2,
+      "enunciado": "¿Cuál de las siguientes es una causa frecuente de fracaso en los equipos de trabajo?",
+      "opciones": {
+        "A": "Objetivos medibles.",
+        "B": "Evaluación periódica del desempeño.",
+        "C": "Definición clara de roles.",
+        "D": "Ambigüedad en las responsabilidades."
+      },
+      "correcta": "D",
+      "tema": "Trabajo en equipo"
+    },
+    {
+      "numero": 3,
+      "enunciado": "Ablactar es:",
+      "opciones": {
+        "A": "Consiste en ablandar una masa/pasta dándole pequeños golpecitos normalmente con un rodillo para que se rompan sus partículas fibrosas.",
+        "B": "Obtener una fruta cristalizada con azúcar.",
+        "C": "Incorporar leche a una masa o salsa.",
+        "D": "Añadir agua hirviendo sobre pan para hacer una sopa."
+      },
+      "correcta": "C",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 4,
+      "enunciado": "¿Cómo se denominan los subproductos que se forman por la degradación de los aceites y grasas durante el proceso de fritura?",
+      "opciones": {
+        "A": "Micotoxinas.",
+        "B": "Contaminantes ambientales.",
+        "C": "Acrilamida.",
+        "D": "Compuestos polares."
+      },
+      "correcta": "D",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 5,
+      "enunciado": "Según el vigente Estatuto de Autonomía de Aragón, ¿quién representa al pueblo aragonés y ejerce la potestad legislativa?",
+      "opciones": {
+        "A": "Las Cortes de Aragón.",
+        "B": "El Gobierno de Aragón.",
+        "C": "El Presidente del Gobierno de Aragón.",
+        "D": "El Rey."
+      },
+      "correcta": "A",
+      "tema": "Normativa"
+    },
+    {
+      "numero": 6,
+      "enunciado": "¿De los siguientes utensilios cual no pertenece al utillaje de cocina?",
+      "opciones": {
+        "A": "Erizo.",
+        "B": "Cuerna.",
+        "C": "Cureta.",
+        "D": "Araña."
+      },
+      "correcta": "C",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 7,
+      "enunciado": "¿Qué es un “florón”?",
+      "opciones": {
+        "A": "Un utensilio de cocina con forma redondeada utilizada para dar forma redonda (corona) generalmente se utiliza para masas de repostería.",
+        "B": "Es el punto de concentración del azúcar invertido.",
+        "C": "Es una masa tipo Foccacia que al cocerla se le añade aceite.",
+        "D": "Pieza pequeña de hojaldre, en forma de media luna."
+      },
+      "correcta": "D",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 8,
+      "enunciado": "¿Qué es un “astaco”?",
+      "opciones": {
+        "A": "Pez de agua dulce.",
+        "B": "Cirrípedo.",
+        "C": "Cangrejo de agua dulce.",
+        "D": "Ninguna es correcta."
+      },
+      "correcta": "C",
+      "tema": "Cocina y alimentación",
+      "bloquear_orden": true
+    },
+    {
+      "numero": 9,
+      "enunciado": "El arroz al estilo Madras es:",
+      "opciones": {
+        "A": "Especie de arroz Pilaf al que se adiciona pasas blanqueadas y coco rallado.",
+        "B": "Arroz con leche, azúcar, vainilla, yemas de huevo.",
+        "C": "Arroz con leche, vainilla, nata montada y gelatina.",
+        "D": "Se rehoga el arroz con mantequilla, vino blanco y tuétano"
+      },
+      "correcta": "A",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 10,
+      "enunciado": "Según el artículo 27 de la Ley 5/2019, de 21 de marzo, de derechos y garantías de las personas con discapacidad en Aragón:",
+      "opciones": {
+        "A": "En las convocatorias de acceso al empleo público no se establecerán turnos separados para las personas con discapacidad.",
+        "B": "Tendrán preferencia en la elección de los puestos ofertados para su adjudicación en primer destino las personas aspirantes que, habiendo superado el proceso selectivo, cuenten con una discapacidad igual o superior al 65%.",
+        "C": "En caso de no cubrirse las plazas vacantes reservadas para el turno de discapacidad, se acumularán a las del turno libre.",
+        "D": "En las ofertas de empleo público se reservará un cupo no superior al 8% de las vacantes para ser cubiertas entre personas con discapacidad."
+      },
+      "correcta": "B",
+      "tema": "Normativa"
+    },
+    {
+      "numero": 11,
+      "enunciado": "¿Cómo se llama la representación esquemática de las etapas que se llevan a cabo en la elaboración de alimentos?",
+      "opciones": {
+        "A": "Ficha técnica del producto.",
+        "B": "Plan de trazabilidad.",
+        "C": "Plan de proveedores.",
+        "D": "Diagrama de flujo."
+      },
+      "correcta": "D",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 12,
+      "enunciado": "Según el artículo 2 de la Constitución española de 1978:",
+      "opciones": {
+        "A": "La Constitución se fundamenta en la indisoluble unidad de la Nación española, patria común e indivisible de todos los españoles, a pesar de la existencia de las comunidades autónomas, nacionalidades y regiones que la integran.",
+        "B": "La Constitución se fundamenta en la indisoluble unidad de la Nación española, patria común e indivisible de todos los españoles, y puede reconocer, previa aprobación de las leyes orgánicas oportunas, el derecho a la autonomía de las nacionalidades y regiones que la integran y la solidaridad entre todas ellas.",
+        "C": "La Constitución se fundamenta en la indisoluble unidad de la Nación española, patria común e indivisible de todos los españoles, y reconoce y garantiza el derecho a la autonomía de las nacionalidades y regiones que la integran y la solidaridad entre todas ellas.",
+        "D": "España se constituye en un Estado social y democrático de Derecho, que propugna como valores superiores de su ordenamiento jurídico la libertad, la justicia, la igualdad y el pluralismo político."
+      },
+      "correcta": "C",
+      "tema": "Normativa"
+    },
+    {
+      "numero": 13,
+      "enunciado": "En la preparación en crudo de vegetales en una cocina profesional, ¿cuál es la actuación más correcta en relación con las operaciones de lavado, pelado y corte, desde el punto de vista higiénico-sanitario?",
+      "opciones": {
+        "A": "Lavar siempre los vegetales después del pelado para evitar la entrada de suciedad en el tejido interno.",
+        "B": "Pelar los vegetales antes del lavado solo cuando presenten suciedad visible.",
+        "C": "Lavar los vegetales enteros siempre que sea posible antes del pelado o troceado, para reducir el riesgo de contaminación cruzada.",
+        "D": "Realizar el lavado final tras el corte mediante inmersión prolongada en agua templada."
+      },
+      "correcta": "C",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 14,
+      "enunciado": "Cuál de los siguientes no es un pescado magro:",
+      "opciones": {
+        "A": "Zapatilla.",
+        "B": "Gallina.",
+        "C": "Pixín.",
+        "D": "Chicharro."
+      },
+      "correcta": "D",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 15,
+      "enunciado": "En la preparación en crudo de vegetales de hoja mediante la técnica de chiffonade ¿qué práctica es la más adecuada para limitar el deterioro del producto y la pérdida de calidad durante el tiempo previo al servicio?",
+      "opciones": {
+        "A": "Realizar la chiffonade con antelación y conservar las hojas cortadas sumergidas en agua fría hasta su uso.",
+        "B": "Cortar las hojas justo antes del servicio y mantenerlas protegidas del aire y de la humedad excesiva.",
+        "C": "Realizar la chiffonade sobre hojas muy frías para ralentizar la oxidación producida por el corte.",
+        "D": "Compactar las tiras de hoja cortadas para reducir su volumen y facilitar su conservación."
+      },
+      "correcta": "B",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 16,
+      "enunciado": "Los azucarillos o bolados son:",
+      "opciones": {
+        "A": "Pasta de azúcar, féculas alimenticias y yema de huevo.",
+        "B": "Pasta esponjosa seca hecha con clara de huevo, almíbar, azúcar y zumo de limón o de otras frutas.",
+        "C": "Pasta de azúcar y especias.",
+        "D": "Pasta de frutos secos endurecida con caramelo."
+      },
+      "correcta": "B",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 17,
+      "enunciado": "¿Qué color tendrá el envase de un arroz de categoría II?",
+      "opciones": {
+        "A": "Rojo.",
+        "B": "Verde.",
+        "C": "Amarillo.",
+        "D": "Azul."
+      },
+      "correcta": "C",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 18,
+      "enunciado": "Ley 31/1995, de prevención de riesgos laborales es de aplicación:",
+      "opciones": {
+        "A": "Tanto en el ámbito de las relaciones laborales reguladas en el texto refundido de la Ley del Estatuto de los Trabajadores, como en el de las relaciones de carácter administrativo o estatutario del personal al servicio de las Administraciones Públicas, con las peculiaridades que, en este caso, se contemplan en la presente Ley o en sus normas de desarrollo.",
+        "B": "En el ámbito de las relaciones de carácter administrativo o estatutario del personal al servicio de las Administraciones Públicas. En el ámbito de las relaciones laborales reguladas en el texto refundido de la Ley del Estatuto de los Trabajadores, se estará a lo dispuesto por los convenios colectivos específicos.",
+        "C": "En defecto de reglamento u ordenanza específica.",
+        "D": "En el ámbito de las relaciones laborales de carácter especial."
+      },
+      "correcta": "A",
+      "tema": "Normativa"
+    },
+    {
+      "numero": 19,
+      "enunciado": "A la mantequilla en pomada, con un picadillo muy fino de chalota, perejil, raifort, albahaca, tomillo, jengibre, ajo, filetes de anchoas, pepinillos en vinagre, alcaparras y tuétano de buey blanqueado y que termina con la adición de sal, cayena, zumo de limón y salsa inglesa, se la conoce como:",
+      "opciones": {
+        "A": "Mantequilla Maître d`hotel.",
+        "B": "Mantequilla Bourguignone.",
+        "C": "Mantequilla Café de París.",
+        "D": "Mantequilla Bercy."
+      },
+      "correcta": "C",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 20,
+      "enunciado": "Según el vigente Estatuto de Autonomía de Aragón:",
+      "opciones": {
+        "A": "Las lenguas y modalidades lingüísticas propias de Aragón constituyen una de las manifestaciones más destacadas del patrimonio histórico y cultural aragonés y un valor social de respeto, convivencia y entendimiento.",
+        "B": "Una ley ordinaria de las Cortes Generales y el correspondiente desarrollo reglamentario establecerán las zonas de uso predominante de las lenguas y modalidades propias de Aragón.",
+        "C": "Las lenguas y modalidades lingüísticas propias de Aragón constituyen una de las manifestaciones más destacadas del patrimonio histórico y cultural aragonés, y serán objeto de respeto, convivencia y entendimiento si así se establece por ley.",
+        "D": "Una ley orgánica de las Cortes de Aragón establecerá las zonas de uso predominante de las lenguas y modalidades propias de Aragón."
+      },
+      "correcta": "A",
+      "tema": "Normativa"
+    },
+    {
+      "numero": 21,
+      "enunciado": "¿Cuál de los siguientes es flor o parte floral?",
+      "opciones": {
+        "A": "Pimienta de cayena.",
+        "B": "Cardamomo.",
+        "C": "Anís estrellado.",
+        "D": "Alcaparra."
+      },
+      "correcta": "D",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 22,
+      "enunciado": "¿Qué característica tiene los huevos duros a la escocesa?",
+      "opciones": {
+        "A": "Huevos duros rellenos de una farsa de salmón, cebolleta picada y mahonesa con mostaza.",
+        "B": "Huevos duros rellenos de una farsa de carne de salchichas y empanados.",
+        "C": "Huevos duros en salsa que contiene mejillones, tomate, whisky, nata, ajo, cebolla y un toque picante de cayena.",
+        "D": "Huevos duros rellenos de haggis (morcilla inglesa) y napados con una velouté de cordero y gratinados con queso strathdon blue."
+      },
+      "correcta": "B",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 23,
+      "enunciado": "Cuando decimos que un helado se denomina mantecado, qué característica tiene que cumplir:",
+      "opciones": {
+        "A": "Deberá contener un mínimo de un 2,5 por 100 de materia grasa exclusivamente de origen lácteo.",
+        "B": "Deberá contener un mínimo de 8 por 100 de materia grasa alimentaria, y las proteínas serán exclusivamente de origen lácteo.",
+        "C": "Deberá llevar un mínimo de un 4 por 100 de yema de huevo.",
+        "D": "Nombre que recibe un helado elaborado con frutos secos (turrón)."
+      },
+      "correcta": "C",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 24,
+      "enunciado": "En relación con el valor nutritivo de los vegetales frescos y su manipulación en crudo en una cocina profesional, ¿cuál de las siguientes afirmaciones es técnicamente más correcta?",
+      "opciones": {
+        "A": "El contenido en vitaminas y minerales de los vegetales es estable y apenas se ve afectado por el corte y el lavado.",
+        "B": "Las principales pérdidas nutritivas en los vegetales se producen exclusivamente durante la cocción.",
+        "C": "La manipulación en crudo puede provocar pérdidas significativas de vitaminas hidrosolubles si no se controla el tiempo, el agua y la superficie de corte.",
+        "D": "El valor nutritivo de los vegetales depende casi exclusivamente de su especie y no de su estado ni de su tratamiento."
+      },
+      "correcta": "C",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 25,
+      "enunciado": "Según el vigente Estatuto de Autonomía de Aragón, Zaragoza, como capital de Aragón:",
+      "opciones": {
+        "A": "Dispondrá de un régimen especial establecido por ley de Cortes de Aragón.",
+        "B": "No se regula ninguna especificidad sobre Zaragoza en el vigente Estatuto de Autonomía de Aragón.",
+        "C": "Dispondrá de un régimen especial establecido por ley de Cortes de Aragón, al igual que Huesca y Teruel.",
+        "D": "Se regulará por las mismas normas que el resto de ciudades de Aragón."
+      },
+      "correcta": "A",
+      "tema": "Normativa"
+    },
+    {
+      "numero": 26,
+      "enunciado": "¿A qué denominamos pan bregado?",
+      "opciones": {
+        "A": "A un pan cuya característica principal es tener la miga blanda.",
+        "B": "A un pan cuya característica principal es tener la miga dura.",
+        "C": "A un pan que no posee casi miga es un pan muy fino y crujiente.",
+        "D": "Es un pan especial para acompañar al sancocho canario."
+      },
+      "correcta": "B",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 27,
+      "enunciado": "¿Qué ingredientes principales lleva la salsa charcutera?",
+      "opciones": {
+        "A": "Una salsa Robert con juliana de pepinillos en vinagre.",
+        "B": "Una Demi glacé con lardones de panceta curada.",
+        "C": "Una salsa Colbert con dados de jamón dulce.",
+        "D": "Una salsa española con juliana de champiñones y jamón serrano."
+      },
+      "correcta": "A",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 28,
+      "enunciado": "Respecto a las alergias alimentarias señale la correcta:",
+      "opciones": {
+        "A": "La proteína del pescado puede ser transportada por el aire durante la preparación.",
+        "B": "Los alérgicos a las proteínas de la leche de vaca pueden tomar leche de cabra.",
+        "C": "La alergia al huevo la causa sólo la yema, especialmente cruda.",
+        "D": "La alergia a los cereales se llama celiaquía."
+      },
+      "correcta": "A",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 29,
+      "enunciado": "A la alimentación distinta a la leche, que se le va incorporando al niño lactante, en torno a los 4-6 meses de vida, se la denomina:",
+      "opciones": {
+        "A": "Alimentación colectiva.",
+        "B": "Alimentación ovoláctica.",
+        "C": "Alimentación sin lactosa.",
+        "D": "Alimentación complementaria."
+      },
+      "correcta": "D",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 30,
+      "enunciado": "¿A qué nos referimos cuando elaboramos un Cimarrón?",
+      "opciones": {
+        "A": "Atún claro.",
+        "B": "Atún rojo.",
+        "C": "Atún rayado.",
+        "D": "Atún blanco."
+      },
+      "correcta": "B",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 31,
+      "enunciado": "Según el vigente Estatuto de Autonomía de Aragón, ¿quién aprueba los presupuestos de la Comunidad Autónoma?",
+      "opciones": {
+        "A": "Las Cortes de Aragón.",
+        "B": "La Dirección General de Presupuestos.",
+        "C": "El Presidente de Aragón.",
+        "D": "El Gobierno de Aragón."
+      },
+      "correcta": "A",
+      "tema": "Normativa"
+    },
+    {
+      "numero": 32,
+      "enunciado": "¿En el asado de un pollo al horno la transmisión de calor al alimento se produce por?",
+      "opciones": {
+        "A": "Radiación y convección",
+        "B": "Conducción.",
+        "C": "Concentración.",
+        "D": "Inducción."
+      },
+      "correcta": "A",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 33,
+      "enunciado": "Según el artículo 11 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público:",
+      "opciones": {
+        "A": "Es personal laboral el que, en virtud de contrato de trabajo formalizado por medio de un nombramiento, en cualquiera de las modalidades de contratación de personal previstas en la legislación de derecho administrativo, presta servicios retribuidos por las Administraciones Públicas.",
+        "B": "Es personal laboral el que, en virtud de un nombramiento formalizado por escrito presta servicios retribuidos por las Administraciones Públicas.",
+        "C": "Es personal laboral el que, en virtud de contrato de trabajo formalizado por escrito, en cualquiera de las modalidades de contratación de personal previstas en la legislación laboral, presta servicios retribuidos por las Administraciones Públicas.",
+        "D": "Es personal laboral el que, en virtud de contrato de trabajo de carácter fijo o indefinido y formalizado por escrito presta servicios retribuidos por las Administraciones Públicas."
+      },
+      "correcta": "C",
+      "tema": "Normativa"
+    },
+    {
+      "numero": 34,
+      "enunciado": "A los alimentos que aportan fundamentalmente materiales estructurales necesarios para el crecimiento, la reparación y la renovación de los tejidos orgánicos, se les llama:",
+      "opciones": {
+        "A": "Plásticos o formadores.",
+        "B": "Energéticos.",
+        "C": "Reguladores.",
+        "D": "Todas son correctas."
+      },
+      "correcta": "A",
+      "tema": "Cocina y alimentación",
+      "bloquear_orden": true
+    },
+    {
+      "numero": 35,
+      "enunciado": "La guarnición Rachel lleva como ingredientes principales:",
+      "opciones": {
+        "A": "Puré de lentejas con tocino y costrones de pan tostado.",
+        "B": "Fondos de alcachofa, láminas de tuétano y perejil picado.",
+        "C": "Coliflor gratinada o en puré con cebollitas glaseadas.",
+        "D": "Ninguna es correcta."
+      },
+      "correcta": "B",
+      "tema": "Cocina y alimentación",
+      "bloquear_orden": true
+    },
+    {
+      "numero": 36,
+      "enunciado": "¿A qué familia pertenecen los crustáceos denominados “galeras”?",
+      "opciones": {
+        "A": "Branquiuros.",
+        "B": "Macruros.",
+        "C": "Estomatópodos.",
+        "D": "Ninguna es correcta."
+      },
+      "correcta": "C",
+      "tema": "Cocina y alimentación",
+      "bloquear_orden": true
+    },
+    {
+      "numero": 37,
+      "enunciado": "Desde el punto de vista de la composición nutricional y del estado del alimento, ¿cuál de las siguientes afirmaciones describe con mayor precisión la diferencia entre una legumbre fresca (guisante, haba tierna) y la misma legumbre en forma seca (lenteja, garbanzo, judía seca)?",
+      "opciones": {
+        "A": "La legumbre fresca presenta mayor biodisponibilidad proteica al no haber sufrido procesos de deshidratación ni reposo fisiológico.",
+        "B": "La legumbre seca posee una mayor concentración de proteínas, hidratos de carbono complejos y energía por unidad de peso, debido a su bajo contenido en agua.",
+        "C": "La legumbre fresca y la seca son nutricionalmente equivalentes, siendo la diferencia principal el contenido en fibra insoluble.",
+        "D": "La legumbre seca es nutricionalmente inferior porque el secado reduce de forma significativa su contenido mineral y proteico."
+      },
+      "correcta": "B",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 38,
+      "enunciado": "Según el vigente Convenio Colectivo para el Personal Laboral de la Administración de la Comunidad Autónoma de Aragón, se reconoce el derecho a una reducción de jornada de una hora diaria sin disminución de retribuciones para el cuidado de menores cuando:",
+      "opciones": {
+        "A": "La persona menor a su cargo tenga reconocido grado de discapacidad.",
+        "B": "La persona menor a su cargo tenga reconocido grado de discapacidad superior al 66%.",
+        "C": "La persona menor a su cargo tenga 6 años o menos.",
+        "D": "Tenga a su cargo dos o más menores de 16 años o menos."
+      },
+      "correcta": "A",
+      "tema": "Normativa"
+    },
+    {
+      "numero": 39,
+      "enunciado": "Respecto a las patatas risoladas señale la correcta:",
+      "opciones": {
+        "A": "La patata se cuece en grasa a baja temperatura durante un periodo más o menos largo.",
+        "B": "La patata se saltea en grasa después de cocerla o asarla hasta que se dore.",
+        "C": "Se fríen con abundante aceite a alta temperatura hasta que se doren.",
+        "D": "Se hace un puré compacto en forma de croqueta, se empana y se fríe."
+      },
+      "correcta": "B",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 40,
+      "enunciado": "Si queremos potenciar el sabor, la textura y el color de un solomillo al Oporto ¿qué añadiríamos al guiso?",
+      "opciones": {
+        "A": "Fumet rubio.",
+        "B": "Fondo claro.",
+        "C": "Glasa.",
+        "D": "Salmorreta."
+      },
+      "correcta": "C",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 41,
+      "enunciado": "Dentro de las dietas terapéuticas, se encuentra una en la que el enfermo no ingiere el alimento a través de la boca, señala cuál de ellas es:",
+      "opciones": {
+        "A": "Dieta macrobiótica.",
+        "B": "Dieta basal.",
+        "C": "Dieta cetogénica.",
+        "D": "Dieta absoluta."
+      },
+      "correcta": "D",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 42,
+      "enunciado": "En relación con la conservación de los alimentos por irradiación, señale la opción incorrecta:",
+      "opciones": {
+        "A": "La irradiación es un método físico no térmico que actúa sobre el ADN de los microorganismos, dificultando su capacidad de multiplicación.",
+        "B": "La irradiación puede emplearse para reducir la carga microbiana de determinados alimentos, aunque no garantiza la destrucción total de esporas bacterianas.",
+        "C": "La irradiación permite prolongar la vida útil de los alimentos sin modificar de forma apreciable sus características sensoriales cuando se aplican dosis autorizadas.",
+        "D": "La irradiación elimina completamente la flora microbiana alterante y patógena, por lo que puede considerarse un método de conservación autosuficiente."
+      },
+      "correcta": "D",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 43,
+      "enunciado": "Según el vigente Convenio Colectivo para el Personal Laboral de la Administración de la Comunidad Autónoma de Aragón, ¿cuál de los siguientes permisos está reconocido?",
+      "opciones": {
+        "A": "Permiso retribuido por fallecimiento de familiares hasta el tercer grado de consanguinidad o afinidad.",
+        "B": "Permiso por matrimonio o registro de pareja estable de 20 días.",
+        "C": "Permiso no retribuido por traslado de domicilio acreditado.",
+        "D": "Permiso de 10 días por nacimiento de hijo."
+      },
+      "correcta": "B",
+      "tema": "Normativa"
+    },
+    {
+      "numero": 44,
+      "enunciado": "¿Qué ensalada contiene pescado?",
+      "opciones": {
+        "A": "Cressonnière.",
+        "B": "Waldorf.",
+        "C": "Aida.",
+        "D": "Nizarda."
+      },
+      "correcta": "D",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 45,
+      "enunciado": "¿Qué técnica utilizaríamos para elaborar un plato con carne de caza y que esta resulte tierna?",
+      "opciones": {
+        "A": "Gran fritura.",
+        "B": "Marinada.",
+        "C": "Cocción fuerte.",
+        "D": "Desangrado previo."
+      },
+      "correcta": "B",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 46,
+      "enunciado": "¿Cuál es el objeto de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres?",
+      "opciones": {
+        "A": "Regular los permisos de maternidad y paternidad.",
+        "B": "Mejorar la regulación de los permisos de las mujeres.",
+        "C": "Hacer efectivo el derecho de igualdad de trato y de oportunidades entre mujeres y hombres.",
+        "D": "Establecer planes específicos de acción para la integración."
+      },
+      "correcta": "C",
+      "tema": "Normativa"
+    },
+    {
+      "numero": 47,
+      "enunciado": "¿Cuál de estos no es un crustáceo?",
+      "opciones": {
+        "A": "Cigala.",
+        "B": "Almeja.",
+        "C": "Bogavante.",
+        "D": "Langostino."
+      },
+      "correcta": "B",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 48,
+      "enunciado": "Una crepa es:",
+      "opciones": {
+        "A": "Una cresta de una especie gallinácea.",
+        "B": "Una leguminosa abundante en Asturias muy utilizada para la base de la fabada.",
+        "C": "Un pescado plano de río.",
+        "D": "Una oblea muy fina elaborada con harina, huevos y leche."
+      },
+      "correcta": "D",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 49,
+      "enunciado": "Los mariscos se pueden clasificar en:",
+      "opciones": {
+        "A": "Mariscos frescos.",
+        "B": "Mariscos congelados.",
+        "C": "Mariscos deshidratados o liofilizados.",
+        "D": "Todas las respuestas anteriores son correctas."
+      },
+      "correcta": "D",
+      "tema": "Cocina y alimentación",
+      "bloquear_orden": true
+    },
+    {
+      "numero": 50,
+      "enunciado": "¿Qué es el Sorgo?",
+      "opciones": {
+        "A": "Un pescado azul, parecido a la Dorada con cuerpo mateado y aspecto ovalado. Propio de los mares Atlántico, Cantábrico y Mediterráneo.",
+        "B": "Variedad de leguminosa mondada.",
+        "C": "Es el fruto procedente del Sorghum Vulgare.",
+        "D": "A y B son correctas."
+      },
+      "correcta": "C",
+      "tema": "Cocina y alimentación",
+      "bloquear_orden": true
+    },
+    {
+      "numero": 51,
+      "enunciado": "¿A qué grupo pertenecen las vieiras?",
+      "opciones": {
+        "A": "Equivalvos.",
+        "B": "Inequivalvos.",
+        "C": "Univalvos.",
+        "D": "Ninguna es correcta."
+      },
+      "correcta": "B",
+      "tema": "Cocina y alimentación",
+      "bloquear_orden": true
+    },
+    {
+      "numero": 52,
+      "enunciado": "Valor nutricional destacable del pescado, señala la respuesta incorrecta:",
+      "opciones": {
+        "A": "Omega 3.",
+        "B": "Vitamina A.",
+        "C": "Vitamina C.",
+        "D": "Ácidos grasos poliinsaturados."
+      },
+      "correcta": "C",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 53,
+      "enunciado": "Durante la preparación del salsifí en una cocina profesional, ¿cuál de las siguientes prácticas es técnicamente correcta para preservar su calidad?",
+      "opciones": {
+        "A": "Pelarlo en seco y conservarlo al aire hasta la cocción.",
+        "B": "Pelarlo y sumergirlo inmediatamente en agua acidulada.",
+        "C": "Pelarlo y guardarlo en cámara sin ningún tratamiento.",
+        "D": "Cocerlo directamente sin pelar para evitar oxidaciones."
+      },
+      "correcta": "B",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 54,
+      "enunciado": "Según la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, ¿cuándo se considera que existe discriminación directa por razón de sexo?",
+      "opciones": {
+        "A": "Se considera discriminación directa por razón de sexo la situación en que se encuentra una persona que sea, haya sido o pudiera ser tratada, en atención a su sexo, de manera menos favorable que otra en situación comparable.",
+        "B": "Se considera discriminación directa por razón de sexo cuando hay más hombres que mujeres en un ámbito concreto.",
+        "C": "Se considera discriminación directa por razón de sexo cuando no hay medidas de conciliación.",
+        "D": "Se considera discriminación directa por razón de sexo cuando existe un comportamiento, verbal o físico, de naturaleza sexual que tenga el propósito o produzca el efecto de atentar contra la dignidad de una persona, en particular cuando se crea un entorno intimidatorio, degradante u ofensivo"
+      },
+      "correcta": "A",
+      "tema": "Normativa"
+    },
+    {
+      "numero": 55,
+      "enunciado": "Un buey es…",
+      "opciones": {
+        "A": "El macho bovino adulto no castrado.",
+        "B": "El macho bovino joven no castrado.",
+        "C": "El macho bovino adulto castrado.",
+        "D": "El macho bovino joven castrado."
+      },
+      "correcta": "C",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 56,
+      "enunciado": "¿Qué es una Cochinilla?",
+      "opciones": {
+        "A": "Es un guiso que se hace utilizando tajadas de cochifrito o cerdo.",
+        "B": "Aguardiente de León.",
+        "C": "Colorante rojo, que se obtiene de un insecto reducido a polvo que vive en el nogal.",
+        "D": "Es la especie femenina del cochinillo."
+      },
+      "correcta": "C",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 57,
+      "enunciado": "¿Cuál no es una parte del solomillo?",
+      "opciones": {
+        "A": "Punta.",
+        "B": "Cabeza.",
+        "C": "Extremo.",
+        "D": "Centro."
+      },
+      "correcta": "C",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 58,
+      "enunciado": "¿Qué operadores económicos que elaboren o sirvan comidas preparadas deberán disponer de “comidas testigo” para posibilitar la realización de los estudios epidemiológicos?",
+      "opciones": {
+        "A": "Destinados a residencias de mayores, centros de día, comedores escolares, escuelas infantiles, hospitales, campamentos infantiles u otras colectividades similares.",
+        "B": "Por encargo para grupos o eventos de más de 40 personas.",
+        "C": "Para medios de transporte.",
+        "D": "Todas son correctas."
+      },
+      "correcta": "D",
+      "tema": "Cocina y alimentación",
+      "bloquear_orden": true
+    },
+    {
+      "numero": 59,
+      "enunciado": "Según el vigente Convenio Colectivo para el Personal Laboral de la Administración de la Comunidad Autónoma de Aragón, se consideran faltas leves:",
+      "opciones": {
+        "A": "Simular la presencia de otro u otra empleado o empleada fichando o firmando por él o ella con el fin de eludir los controles horarios.",
+        "B": "La disminución continuada y voluntaria en el rendimiento de trabajo normal o pactado.",
+        "C": "La no utilización de los equipos de protección individual.",
+        "D": "Las acciones u omisiones dirigidas a evadir los sistemas de control horarios o a impedir que sean detectados los incumplimientos injustificados de la jornada de trabajo, que no se encuentren incluidas en el apartado d) del artículo 112."
+      },
+      "correcta": "D",
+      "tema": "Normativa"
+    },
+    {
+      "numero": 60,
+      "enunciado": "La garrofa se utiliza muy habitualmente en cocina para:",
+      "opciones": {
+        "A": "La corrección de bebidas alcohólicas de baja calidad.",
+        "B": "La repostería.",
+        "C": "La elaboración de fondos oscuros y salsas de carne.",
+        "D": "La elaboración de la paella valenciana."
+      },
+      "correcta": "B",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 61,
+      "enunciado": "¿Cuáles son los ingredientes principales de una merluza Argenteuil?",
+      "opciones": {
+        "A": "Merluza, ajo, guindilla, azafrán y guisantes.",
+        "B": "Merluza, ajo, perejil, almejas, azafrán y vino blanco.",
+        "C": "Mantequilla, guisantes, velouté de champiñones.",
+        "D": "Merluza, puntas de espárragos, limón y vino blanco."
+      },
+      "correcta": "D",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 62,
+      "enunciado": "La carne picada se mantendrá a una temperatura interna de:",
+      "opciones": {
+        "A": "Igual o inferior a 2 º C.",
+        "B": "Igual o inferior a 4 º C.",
+        "C": "Igual o inferior a 6 º C.",
+        "D": "Igual o inferior a 8 º C."
+      },
+      "correcta": "A",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 63,
+      "enunciado": "La corteza de la nuez moscada se llama:",
+      "opciones": {
+        "A": "Salvia.",
+        "B": "Cálamo.",
+        "C": "Jengibre.",
+        "D": "Macis."
+      },
+      "correcta": "D",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 64,
+      "enunciado": "Según el artículo 24 de la Ley 7/2019, de Igualdad de Oportunidades entre Mujeres y Hombres en Aragón, se garantizará el principio de representación equilibrada de mujeres y hombres en las instituciones y en los órganos públicos:",
+      "opciones": {
+        "A": "En la composición de cualesquiera órganos colegiados que se constituyan para la selección de personal de nuevo ingreso o la provisión de puestos de trabajo y para la concesión de ayudas, subvenciones, becas o premios.",
+        "B": "En todos los órganos cuya designación corresponda al Gobierno de Aragón. En caso de no ser posible deberán establecerse medidas transitorias, de tal forma que en un plazo máximo de 3 años se llegue a un principio de representación equilibrada.",
+        "C": "Siendo suficiente con considerarlo un principio de general aplicación.",
+        "D": "Promoviendo la apertura de expedientes disciplinarios cuando se realicen acciones que lo obstaculicen."
+      },
+      "correcta": "A",
+      "tema": "Normativa"
+    },
+    {
+      "numero": 65,
+      "enunciado": "¿Qué harina tiene limitado o regulado su consumo humano debido a posibles riesgos para la salud?",
+      "opciones": {
+        "A": "Harina de cáñamo.",
+        "B": "Harina de farro.",
+        "C": "Harina de sorgo.",
+        "D": "Harina de almorta."
+      },
+      "correcta": "D",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 66,
+      "enunciado": "¿Cómo se obtiene un pan de flama?",
+      "opciones": {
+        "A": "Se obtiene con mayor proporción de agua que el pan Candeal y no es preciso el uso de cilindros refinadores.",
+        "B": "Se obtiene amasando mucho la masa del pan para que no suba tanto la miga y así obtener un pan más crujiente.",
+        "C": "Es un pan elaborado con harina integral.",
+        "D": "Es un pan especial elaborado normalmente en moldes cilíndricos y mezclado con harina de trigo blanca y harina integral."
+      },
+      "correcta": "A",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 67,
+      "enunciado": "Cuáles son las características de la crema Dieppoise:",
+      "opciones": {
+        "A": "Velouté de ave adicionada de crema de leche guarnecida con quenelles de ave.",
+        "B": "Velouté de caza, adicionado con crema de leche, mantequilla, guarnecido con juliana de trufas.",
+        "C": "Velouté de pescado elaborado con fondo de cocción de los mejillones, apio y champiñones, adicionado de crema de leche, guarnecido con bolas de gamba y mejillones.",
+        "D": "Velouté de pescado guarnecido con “quenelles” de patata y queso aromatizado con vino, estragón y tomate concassé."
+      },
+      "correcta": "C",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 68,
+      "enunciado": "¿Cómo se llama al corte de pequeños filetes o tiras de vaca, ternera, cerdo o aves deshuesadas, que se preparan generalmente salteados, y casi siempre cubiertos de salsas tales como curry, a la crema…?",
+      "opciones": {
+        "A": "Empella.",
+        "B": "Empire.",
+        "C": "Emincés.",
+        "D": "Enchilar."
+      },
+      "correcta": "C",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 69,
+      "enunciado": "Respecto al plan de trazabilidad señale la incorrecta:",
+      "opciones": {
+        "A": "Se debe designar a una persona o personas responsables del plan.",
+        "B": "Si hay una incidencia en la recepción de materias primas se podrá consultar el plan de control de proveedores.",
+        "C": "Si hay una incidencia en el nivel de producción, se eliminarán las materias primas y los productos elaborados.",
+        "D": "Se puede comprobar que el plan funciona con controles visuales y revisando los registros."
+      },
+      "correcta": "C",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 70,
+      "enunciado": "La parte del vacuno denominada “pez”, ¿a qué categoría pertenece?",
+      "opciones": {
+        "A": "Especial.",
+        "B": "Primera A.",
+        "C": "Primera B.",
+        "D": "Tercera."
+      },
+      "correcta": "C",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 71,
+      "enunciado": "¿Dónde reside la soberanía nacional según la Constitución española de 1978?",
+      "opciones": {
+        "A": "La soberanía nacional reside en las comunidades autónomas, nacionalidades y regiones que componen España.",
+        "B": "La soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado.",
+        "C": "La Constitución española de 1978 no recoge el concepto de soberanía nacional.",
+        "D": "La soberanía nacional reside en el Rey y en el presidente del Gobierno."
+      },
+      "correcta": "B",
+      "tema": "Normativa"
+    },
+    {
+      "numero": 72,
+      "enunciado": "¿Cuál de las siguientes es una característica esencial de un equipo de trabajo eficaz?",
+      "opciones": {
+        "A": "Competencia interna constante.",
+        "B": "Objetivos individuales prioritarios.",
+        "C": "Objetivos comunes claramente definidos.",
+        "D": "Liderazgo autoritario."
+      },
+      "correcta": "C",
+      "tema": "Trabajo en equipo"
+    },
+    {
+      "numero": 73,
+      "enunciado": "¿Cuál de estos alimentos que se nombran a continuación lleva la salsa “worcestershire”?",
+      "opciones": {
+        "A": "Arenque ahumado.",
+        "B": "Anchoas.",
+        "C": "Chiles rojos macerados en vinagre y sal.",
+        "D": "Extracto de algas."
+      },
+      "correcta": "B",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 74,
+      "enunciado": "Según el vigente Estatuto de Autonomía de Aragón:",
+      "opciones": {
+        "A": "Aragón es una nacionalidad histórica.",
+        "B": "Aragón es una comunidad histórica.",
+        "C": "Aragón es una región histórica.",
+        "D": "Aragón es una comunidad, nacionalidad y región histórica."
+      },
+      "correcta": "A",
+      "tema": "Normativa"
+    },
+    {
+      "numero": 75,
+      "enunciado": "La guarnición “bella Elena” deberá llevar:",
+      "opciones": {
+        "A": "Champiñones, zanahorias torneadas y croquetas de patata.",
+        "B": "Col braseada, castañas, cebollitas y tocino.",
+        "C": "Judías blancas, salsa bretona y perejil picado.",
+        "D": "Ostras escalfadas, quisquillas y salsa normanda."
+      },
+      "correcta": "A",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 76,
+      "enunciado": "¿Cuál de las siguientes elaboraciones no está compuesta principalmente por hortalizas?",
+      "opciones": {
+        "A": "Fritada.",
+        "B": "Escalivada.",
+        "C": "Tumbet.",
+        "D": "Gazpacho manchego."
+      },
+      "correcta": "D",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 77,
+      "enunciado": "En el peso de un huevo de gallina, ¿qué porcentaje aproximado de los siguientes es el que representa la yema?",
+      "opciones": {
+        "A": "60%.",
+        "B": "30%.",
+        "C": "10%.",
+        "D": "Ninguna es correcta."
+      },
+      "correcta": "B",
+      "tema": "Cocina y alimentación",
+      "bloquear_orden": true
+    },
+    {
+      "numero": 78,
+      "enunciado": "Los preparados para flanes, cremas y postres instantáneos podrán contener:",
+      "opciones": {
+        "A": "Polvo de leche.",
+        "B": "Frutas desecadas enteras.",
+        "C": "Especias.",
+        "D": "Todas son correctas."
+      },
+      "correcta": "D",
+      "tema": "Cocina y alimentación",
+      "bloquear_orden": true
+    },
+    {
+      "numero": 79,
+      "enunciado": "¿Qué tipo de legumbre lleva tradicionalmente la cazuela de fideos a la malagueña?",
+      "opciones": {
+        "A": "Habichuelas blancas.",
+        "B": "Garbanzo lechoso andaluz.",
+        "C": "Lenteja pardina.",
+        "D": "Ninguna es correcta."
+      },
+      "correcta": "D",
+      "tema": "Cocina y alimentación",
+      "bloquear_orden": true
+    },
+    {
+      "numero": 80,
+      "enunciado": "¿Cuál es la misión de las Fuerzas Armadas según la Constitución española de 1978?",
+      "opciones": {
+        "A": "Las Fuerzas Armadas tienen como misión garantizar la soberanía e independencia de España, defender su integridad territorial y el ordenamiento constitucional.",
+        "B": "Las Fuerzas Armadas tienen como misión salvaguardar la figura del Rey, del presidente del Gobierno, así como la soberanía e independencia de España.",
+        "C": "Las misión de las Fuerzas Armadas se aprobará, en su caso, en una ley orgánica u ordinaria.",
+        "D": "Las Fuerzas Armadas tienen como misión salvaguardar la figura del Rey, del presidente del Gobierno y de todos los españoles y extranjeros que residan legalmente en España."
+      },
+      "correcta": "A",
+      "tema": "Normativa"
+    },
+    {
+      "numero": 81,
+      "enunciado": "Respecto al merengue:",
+      "opciones": {
+        "A": "Se elabora con un litro de claras y almíbar a 22º Baumé.",
+        "B": "El merengue elaborado en frio se llama italiano.",
+        "C": "Se elabora con claras y azúcar a punto de bola floja.",
+        "D": "Todas son ciertas."
+      },
+      "correcta": null,
+      "anulada": true,
+      "tema": "Cocina y alimentación",
+      "bloquear_orden": true
+    },
+    {
+      "numero": 82,
+      "enunciado": "¿Qué cantidad mínima de fruta llevará una mermelada?",
+      "opciones": {
+        "A": "El 50 por 100.",
+        "B": "El 75 por 100.",
+        "C": "El 65 por 100.",
+        "D": "El 30 por 100."
+      },
+      "correcta": "D",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 83,
+      "enunciado": "¿Qué alimento no incluirías en una dieta Kosher?",
+      "opciones": {
+        "A": "Marisco.",
+        "B": "Cerdo.",
+        "C": "Carne mezclada con leche.",
+        "D": "Ninguno de los anteriores."
+      },
+      "correcta": "D",
+      "tema": "Cocina y alimentación",
+      "bloquear_orden": true
+    },
+    {
+      "numero": 84,
+      "enunciado": "Los derivados de los huevos se clasifican en:",
+      "opciones": {
+        "A": "Primarios, secos y productos compuestos.",
+        "B": "XL, L, M y S.",
+        "C": "Categoría A y categoría B.",
+        "D": "Clara, yema y huevo liquido pasteurizados."
+      },
+      "correcta": "A",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 85,
+      "enunciado": "Según la Constitución Española de 1978:",
+      "opciones": {
+        "A": "Una ley ordinaria podrá reconocer banderas y enseñas propias de las Comunidades Autónomas. Estas se utilizarán junto a la bandera de España en sus edificios públicos y en sus actos oficiales.",
+        "B": "La Constitución reconoce las banderas y enseñas propias de las Comunidades Autónomas. Estas se utilizarán junto a la bandera de España en sus edificios públicos y en sus actos oficiales.",
+        "C": "Las Comunidades Autónomas no tienen banderas ni enseñas propias, solo podrá utilizarse la bandera de España en sus edificios públicos y en sus actos oficiales.",
+        "D": "Los Estatutos podrán reconocer banderas y enseñas propias de las Comunidades Autónomas. Estas se utilizarán junto a la bandera de España en sus edificios públicos y en sus actos oficiales."
+      },
+      "correcta": "D",
+      "tema": "Normativa"
+    },
+    {
+      "numero": 86,
+      "enunciado": "Las comidas testigo estarán claramente identificadas y fechadas, se conservarán debidamente protegidas en refrigeración a una temperatura:",
+      "opciones": {
+        "A": "igual o inferior a 6 °C o en congelación a una temperatura igual o inferior a –18 °C, durante un mínimo de siete días y la cantidad corresponderá a una ración individual de como mínimo de 100 g.",
+        "B": "igual o inferior a 5 °C o en congelación a una temperatura igual o inferior a –18 °C, durante un mínimo de siete días y la cantidad corresponderá a una ración individual de como mínimo de 80 g.",
+        "C": "igual o inferior a 4 °C o en congelación a una temperatura igual o inferior a –18 °C, durante un mínimo de siete días y la cantidad corresponderá a una ración individual de como mínimo de 100 g.",
+        "D": "igual o inferior a 7 °C o en congelación a una temperatura igual o inferior a –15 °C, durante un mínimo de siete días y la cantidad corresponderá a una ración individual de como mínimo de 150 g."
+      },
+      "correcta": "C",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 87,
+      "enunciado": "La pitahaya es:",
+      "opciones": {
+        "A": "Es un pescado.",
+        "B": "Es una fruta.",
+        "C": "Es un molusco.",
+        "D": "Ninguna es correcta."
+      },
+      "correcta": "B",
+      "tema": "Cocina y alimentación",
+      "bloquear_orden": true
+    },
+    {
+      "numero": 88,
+      "enunciado": "Sabrías decirnos, de entre las opciones siguientes, ¿en cuál de ellas los huevos no se cocinan con cascara?",
+      "opciones": {
+        "A": "Pasados por agua.",
+        "B": "Mollet.",
+        "C": "Moldeados.",
+        "D": "Duros."
+      },
+      "correcta": "C",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 89,
+      "enunciado": "¿Qué gas se utiliza para elaborar espumas, mousse y nata montada con un sifón de cocina?",
+      "opciones": {
+        "A": "Oxido nitroso.",
+        "B": "Dióxido de carbono.",
+        "C": "C2h4.",
+        "D": "CO2."
+      },
+      "correcta": "A",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 90,
+      "enunciado": "¿Cuáles son los nutrientes esenciales para el metabolismo?",
+      "opciones": {
+        "A": "Vitaminas, agua e hidratos de carbono.",
+        "B": "Proteínas, grasas y sales minerales.",
+        "C": "A y B son correctas.",
+        "D": "Ninguna es correcta."
+      },
+      "correcta": "C",
+      "tema": "Cocina y alimentación",
+      "bloquear_orden": true
+    },
+    {
+      "numero": 91,
+      "enunciado": "¿Qué corte de carne no corresponde al despiece de la bola?",
+      "opciones": {
+        "A": "Babilla.",
+        "B": "Contra.",
+        "C": "Tapa.",
+        "D": "Pez."
+      },
+      "correcta": "D",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 92,
+      "enunciado": "¿Qué tortilla lleva entre sus principales ingredientes sesos y criadillas?",
+      "opciones": {
+        "A": "Tortilla Cazador.",
+        "B": "Tortilla Sacromonte.",
+        "C": "Tortilla del Pastor.",
+        "D": "Tortilla Turca."
+      },
+      "correcta": "B",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 93,
+      "enunciado": "Si en un huevo de gallina, dentro de la unión europea, encontramos impreso sobre su cascara el siguiente código: 3ES50010496, ¿podrías indicar de las siguientes respuestas cuál es la correcta?",
+      "opciones": {
+        "A": "Es un huevo de gallina criada en el suelo.",
+        "B": "Es un huevo de gallina criada en jaula.",
+        "C": "Es un huevo de gallina de producción ecológica.",
+        "D": "Es un huevo de gallina campera."
+      },
+      "correcta": "B",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 94,
+      "enunciado": "Según el Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, los empleados públicos se clasifican en:",
+      "opciones": {
+        "A": "Funcionarios de carrera; Funcionarios interinos; Personal laboral, ya sea fijo, por tiempo indefinido o temporal; Personal eventual.",
+        "B": "Funcionarios de carrera; Funcionarios interinos; Personal laboral, ya sea fijo, por tiempo indefinido o temporal; Personal eventual; Altos cargos.",
+        "C": "Funcionarios de carrera; Funcionarios interinos; Funcionarios sustitutos; Personal laboral, ya sea fijo, por tiempo indefinido o temporal; Personal eventual.",
+        "D": "Funcionarios de carrera; Funcionarios interinos; Estatutarios fijos o temporales; Personal laboral, ya sea fijo, por tiempo indefinido o temporal; Personal eventual; Altos cargos."
+      },
+      "correcta": "A",
+      "tema": "Normativa"
+    },
+    {
+      "numero": 95,
+      "enunciado": "Es un tipo de jamón “crudo” colocado en una salmuera compuesta de vino tinto, romero y aceite de oliva, se ahuma después de salarlo” ¿A qué tipo de jamón nos referimos?",
+      "opciones": {
+        "A": "Jamón de Parma.",
+        "B": "Jamón cocido en dulce.",
+        "C": "Prosciutto cotto.",
+        "D": "Jamón de Bayona."
+      },
+      "correcta": "D",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 96,
+      "enunciado": "De las siguientes definiciones, elige la que define a los huevos frescos:",
+      "opciones": {
+        "A": "Se mantienen durante mas de quince días, sin exceder de treinta días, en cámaras o locales con temperaturas que no excedan los 4 grados.",
+        "B": "No han sufrido más manipulaciones que una limpieza en seco. Observados al ovoscopio, aparecerán completamente claros, sin sombra alguna.",
+        "C": "Han permanecido en cámara frigorífica, a 0 grados, por un periodo superior a treinta días e inferior a seis meses.",
+        "D": "Están rotos, incluso parcialmente, pero con las membranas intactas, lo que, sin estar alterados, presentan un olor y sabor que no son los característicos."
+      },
+      "correcta": "B",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 97,
+      "enunciado": "Los ácidos grasos Omega 6 y Omega 3 son:",
+      "opciones": {
+        "A": "Poliinsaturados.",
+        "B": "Saturados.",
+        "C": "Monoinsaturados.",
+        "D": "Ninguna es correcta."
+      },
+      "correcta": "A",
+      "tema": "Cocina y alimentación",
+      "bloquear_orden": true
+    },
+    {
+      "numero": 98,
+      "enunciado": "La vitamina B12 se encuentra principalmente en:",
+      "opciones": {
+        "A": "Vegetales de hoja verde.",
+        "B": "Aceite de hígado de bacalao.",
+        "C": "Hígado y huevos.",
+        "D": "Aceite de oliva."
+      },
+      "correcta": "C",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 99,
+      "enunciado": "La guarnición oriental contiene:",
+      "opciones": {
+        "A": "Tomates rellenos de arroz a la griega y croquetas de batata.",
+        "B": "Zanahorias y nabos torneados, cebollitas, lechuga y patata.",
+        "C": "Fondos de alcachofa rellenos de guisantes y bolitas de zanahoria.",
+        "D": "Aceitunas deshuesadas, anchoa, perifollo, estragón y mantequilla."
+      },
+      "correcta": "A",
+      "tema": "Cocina y alimentación"
+    },
+    {
+      "numero": 100,
+      "enunciado": "Según el vigente Estatuto de Autonomía de Aragón, la bandera de Aragón es:",
+      "opciones": {
+        "A": "La tradicional de las cuatro barras rojas horizontales sobre fondo amarillo.",
+        "B": "La tradicional de las cinco barras rojas horizontales sobre fondo amarillo.",
+        "C": "La tradicional de las cinco barras amarillas horizontales sobre fondo rojo.",
+        "D": "La tradicional de las cuatro barras amarillas horizontales sobre fondo rojo."
+      },
+      "correcta": "A",
+      "tema": "Normativa"
+    },
+    {
+      "numero": 101,
+      "enunciado": "Según el artículo 75 de la Ley 5/2021, de 29 de junio, de Organización y Régimen Jurídico del Sector Público Autonómico de Aragón:",
+      "opciones": {
+        "A": "Las normas que establezcan la organización de la Administración fijarán la estructura que se considere imprescindible para el adecuado ejercicio de sus competencias y deberán distribuir estas entre los diferentes órganos y departamentos, de manera que las unidades y los puestos de trabajo se adapten con flexibilidad a los objetivos que, en cada momento, les sean asignados y tengan la adecuada dotación presupuestaria.",
+        "B": "Las normas que establezcan la organización de la Administración de la comunidad autónoma fijarán la estructura que se considere imprescindible para el adecuado ejercicio de sus competencias y deberán distribuir estas entre los diferentes órganos, de manera que las unidades y los puestos de trabajo se adapten con flexibilidad a los objetivos que, en cada momento, les sean asignados.",
+        "C": "Las normas que establezcan la organización de la Administración fijarán la estructura que se considere imprescindible para el adecuado ejercicio de sus competencias y deberán distribuir estas entre los diferentes órganos y de acuerdo con los recursos disponibles, de manera que las unidades y los puestos de trabajo se adapten con flexibilidad y eficacia a los objetivos que, en cada momento, les sean asignados.",
+        "D": "Las normas que establezcan la organización de la Administración de la comunidad autónoma fijarán la estructura que se considere imprescindible para el adecuado ejercicio de sus competencias, tanto delegadas como propias, y deberán distribuir estas entre los diferentes órganos, de manera que las unidades y los puestos de trabajo se adapten con flexibilidad a los objetivos que, en cada momento, les sean asignados"
+      },
+      "correcta": "B",
+      "tema": "Normativa",
+      "reserva": true
+    },
+    {
+      "numero": 102,
+      "enunciado": "Según la Ley 5/2021, de 29 de junio, de Organización y Régimen Jurídico del Sector Público Autonómico de Aragón, las unidades administrativas:",
+      "opciones": {
+        "A": "Las unidades administrativas se crearán, modificarán y eliminarán a través de las relaciones de puestos de trabajo o convenio colectivo, de acuerdo con lo que dispongan las normas sobre modificación de estructuras que apruebe el Gobierno de Aragón a propuesta del titular del departamento competente en materia de hacienda y función pública.",
+        "B": "Las unidades administrativas se crearán, modificarán y suprimirán a través de las relaciones de puestos de trabajo, de acuerdo con lo que dispongan las normas sobre modificación de estructuras que apruebe el Gobierno de Aragón a propuesta del titular del departamento competente en materia de función pública.",
+        "C": "Las unidades administrativas se crearán, modificarán y eliminarán a través de las relaciones de puestos de trabajo o convenio colectivo, de acuerdo con lo que dispongan las normas sobre modificación de estructuras que apruebe el Gobierno de Aragón a propuesta del titular del departamento competente en materia de hacienda y función pública.",
+        "D": "Las unidades administrativas se crearán, modificarán y suprimirán a través de las relaciones de puestos de trabajo o convenio colectivo, de acuerdo con lo que dispongan las normas sobre modificación de estructuras que apruebe el Gobierno de Aragón a propuesta de los titulares de los departamentos competentes en materia de presidencia y de función pública."
+      },
+      "correcta": "B",
+      "tema": "Normativa",
+      "reserva": true
+    },
+    {
+      "numero": 103,
+      "enunciado": "¿Qué es una vinagrada?",
+      "opciones": {
+        "A": "Salmuera para curar pepinillos y demás hortalizas.",
+        "B": "Bebida refrescante con base de vinagre, agua y azúcar.",
+        "C": "Salsa similar al chimi-churri con base de vinagre de jerez.",
+        "D": "Nombre que se le da a la preparación de “leche de tigre” para elaborar ceviche."
+      },
+      "correcta": "B",
+      "tema": "Cocina y alimentación",
+      "reserva": true
+    },
+    {
+      "numero": 104,
+      "enunciado": "¿Qué fase del modelo de Tuckman se caracteriza por la aparición de conflictos y desacuerdos?",
+      "opciones": {
+        "A": "Tormenta (Storming).",
+        "B": "Normalización (Norming).",
+        "C": "Formación (Forming).",
+        "D": "Desempeño (Performing)."
+      },
+      "correcta": "A",
+      "tema": "Trabajo en equipo",
+      "reserva": true
+    },
+    {
+      "numero": 105,
+      "enunciado": "A medida que el huevo pierde frescura, pierde también agua en forma de vapor a través de los poros de la cascara y la cámara de aire se expande. Sabiendo esto, ¿que medida no puede superar la altura de la cámara de aire de los huevos de categoría A, indicación extra?",
+      "opciones": {
+        "A": "10 milímetros.",
+        "B": "8 milímetros.",
+        "C": "6 milímetros.",
+        "D": "4 milímetros."
+      },
+      "correcta": "D",
+      "tema": "Cocina y alimentación",
+      "reserva": true
+    },
+    {
+      "numero": 106,
+      "enunciado": "De las opciones que se citan a continuación, ¿cuál es la definición de la digestión?",
+      "opciones": {
+        "A": "Es el proceso de absorción de grasas y sacáridos por las células.",
+        "B": "Es la transformación química de los alimentos en el organismo de los seres vivos.",
+        "C": "Es la transformación a nivel celular del calcio y del magnesio por el estómago de los seres vivos.",
+        "D": "Ninguna es correcta."
+      },
+      "correcta": "B",
+      "tema": "Cocina y alimentación",
+      "bloquear_orden": true,
+      "reserva": true
+    },
+    {
+      "numero": 107,
+      "enunciado": "¿Qué competencia interpersonal es fundamental para resolver conflictos en el equipo de trabajo?",
+      "opciones": {
+        "A": "Imposición.",
+        "B": "Indiferencia.",
+        "C": "Asertividad.",
+        "D": "Pasividad."
+      },
+      "correcta": "C",
+      "tema": "Trabajo en equipo",
+      "reserva": true
+    },
+    {
+      "numero": 108,
+      "enunciado": "¿Qué afirmación es correcta?",
+      "opciones": {
+        "A": "Todas las grasas de origen vegetal son insaturadas.",
+        "B": "Las grasas de origen cárnico son generalmente saturadas.",
+        "C": "La grasa de palma y de coco son saturadas.",
+        "D": "Las respuestas B y la C son correctas."
+      },
+      "correcta": "D",
+      "tema": "Cocina y alimentación",
+      "bloquear_orden": true,
+      "reserva": true
+    },
+    {
+      "numero": 109,
+      "enunciado": "La canela se obtiene:",
+      "opciones": {
+        "A": "De la raíz.",
+        "B": "De la hoja.",
+        "C": "De la flor.",
+        "D": "De la corteza."
+      },
+      "correcta": "D",
+      "tema": "Cocina y alimentación",
+      "reserva": true
+    },
+    {
+      "numero": 110,
+      "enunciado": "Una guarnición florentina deberá incluir:",
+      "opciones": {
+        "A": "Tomates.",
+        "B": "Alcachofas.",
+        "C": "Setas.",
+        "D": "Espinacas."
+      },
+      "correcta": "D",
+      "tema": "Cocina y alimentación",
+      "reserva": true
+    }
+  ]
+}
